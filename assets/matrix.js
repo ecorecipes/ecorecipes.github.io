@@ -42,6 +42,33 @@ window.ECORECIPES_MATRIX = {
     "version": "0.1.0",
     "vignettes": 15
   },
+  "AlgebraicGames.jl": {
+    "catlab": true,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
+    "ecoWeak": [
+      "CategoricalDecisionAnalysis.jl",
+      "CategoricalEcology.jl",
+      "CategoricalInfluenceDiagrams.jl",
+      "EcologicalMonitoring.jl",
+      "ResilienceCore.jl",
+      "SocioEcologicalGames.jl",
+      "WildlifeEpidemiology.jl"
+    ],
+    "extWeak": [
+      "Enzyme",
+      "Lux",
+      "Optimisers"
+    ],
+    "julia": "1.13",
+    "lean": true,
+    "pkg": "AlgebraicGames",
+    "version": "0.3.0",
+    "vignettes": 11
+  },
   "ArkModelZoo.jl": {
     "catlab": false,
     "catlabWeak": false,

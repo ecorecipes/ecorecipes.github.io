@@ -599,8 +599,17 @@ window.ECORECIPES = {
       role: "categorical",
       docs: true,
       blurb:
-        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, and Lean 4.30 formal-verification companion across Waves 1–3 via 14 zero-overwrite weakdep extensions and 6 machine-checked certificate schemas.",
-      tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf coalgebra lean certificate",
+        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, and Lean 4.30 formal-verification companion across Waves 1–3 via 14 zero-overwrite weakdep extensions, 6 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
+      tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf coalgebra lean certificate sa-pass",
+    },
+    {
+      name: "AlgebraicGames.jl",
+      family: "decision",
+      role: "categorical",
+      docs: true,
+      blurb:
+        "Compositional game theory, symmetric monoidal lenses, open game nets (pushout cospans, double-category morphisms, pullback stratification), profunctor coends with L1 coarsening bounds, policy institutions, mean-field game solvers, 7 ecorecipes weakdep bridges, and 218 audited Lean 4.30 theorems with 100% SA-PASS alignment.",
+      tags: "catlab acsets lenses open games cospan pushout coend coarse-grain mfg stackelberg institutions lean sa-pass",
     },
     {
       name: "EcologicalInterfaces.jl",
@@ -608,7 +617,7 @@ window.ECORECIPES = {
       role: "foundation",
       docs: true,
       blurb:
-        "Zero-dependency shared interface vocabulary uniting the 56-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
+        "Zero-dependency shared interface vocabulary uniting the 57-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
       tags: "interface vocabulary verbs utility spatial trait foundation glue zero-dep",
     },
     {
@@ -618,7 +627,7 @@ window.ECORECIPES = {
       docs: false,
       lang: "Registry",
       blurb:
-        "General-compatible Julia package registry indexing all 56 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
+        "General-compatible Julia package registry indexing all 57 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
 
@@ -763,8 +772,8 @@ window.ECORECIPES = {
     { want: "Design spatial reserves and conservation portfolios (Marxan/prioritizr MILP, Zonation)", use: ["ConservationPlanning.jl"] },
     { want: "Compute Value of Information (EVPI/EVPPI/EVSI), robust rules, or Lean-certified decisions", use: ["DecisionAnalysis.jl", "InfluenceDiagrams.jl"] },
     { want: "Optimize sequential adaptive management, POMDPs, harvest rules, or MSE", use: ["AdaptiveManagement.jl"] },
-    { want: "Model socio-ecological games, fishery allocation, Ostrom CPRs, or PES/VCG auctions", use: ["SocioEcologicalGames.jl"] },
-    { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalEcology.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
+    { want: "Model socio-ecological games, mean-field equilibria, fishery allocation, Ostrom CPRs, or PES/VCG auctions", use: ["SocioEcologicalGames.jl", "AlgebraicGames.jl"] },
+    { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalEcology.jl", "AlgebraicGames.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
     { want: "Run NetLogo models headlessly or start from a published model zoo", use: ["NetLogo.jl", "ArkModelZoo.jl", "EcologicalBayesianNetworks.jl", "EcologicalCellularAutomata.jl"] },
   ],
 };
