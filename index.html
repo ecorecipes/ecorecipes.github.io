@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ecorecipes: open-source tools for ecological modeling</title>
-<meta name="description" content="A guide to the ecorecipes ecosystem: Julia packages for structured population dynamics, Bayesian networks, cellular automata, agent-based models and statistical fitting in ecology.">
+<title>ecorecipes: open-source Julia suite for ecological modeling &amp; decision analysis</title>
+<meta name="description" content="A guide to the 55-package ecorecipes Julia suite for individual species, populations, communities, and ecosystems: monitoring, SDMs, structured demography, food webs, resilience, landscape disturbance, conservation planning, adaptive management, game theory, and Lean-verified decision analysis.">
 <meta property="og:title" content="ecorecipes">
-<meta property="og:description" content="Open-source Julia packages for ecological modeling, and a guide to choosing among them.">
+<meta property="og:description" content="Open-source Julia packages spanning species, populations, communities, and ecosystems — from field monitoring to conservation planning and Lean-verified decisions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ecorecipes.github.io/">
 <meta name="color-scheme" content="light dark">
@@ -36,8 +36,10 @@
       <span>ecorecipes</span>
     </a>
     <nav aria-label="Sections">
+      <a href="#map">Scale map</a>
       <a href="#guide">Guide</a>
       <a href="#packages">Packages</a>
+      <a href="#matrix">Matrix</a>
       <a href="#install">Install</a>
       <a href="https://github.com/ecorecipes">GitHub</a>
     </nav>
@@ -51,26 +53,38 @@
   <section class="hero">
     <canvas id="hero-ca" aria-hidden="true"></canvas>
     <div class="wrap hero-inner">
-      <p class="eyebrow">Open-source ecological modeling in Julia</p>
+      <p class="eyebrow">Open-source ecological modeling &amp; decision science in Julia 1.13</p>
       <h1>Recipes for modeling living systems</h1>
       <p class="lede">
-        ecorecipes is a family of packages for population dynamics, Bayesian
-        networks, cellular automata, agent-based models and statistical
-        fitting. This page helps you find the one you need.
+        ecorecipes is a composable Julia suite spanning individual species,
+        populations, communities, and ecosystems — from imperfect-detection
+        monitoring and expert elicitation to spatial disturbance, resilience,
+        conservation planning, adaptive control, and Lean-verified decision analysis.
       </p>
       <div class="hero-actions">
-        <a class="btn primary" href="#guide">Find a package by task</a>
-        <a class="btn" href="#packages">Browse all <span data-stat="packages"></span></a>
+        <a class="btn primary" href="#map">Explore Scale × Stage map</a>
+        <a class="btn" href="#packages">Browse all <span data-stat="julia"></span> Julia packages</a>
+        <a class="btn" href="#install">Install via Registry</a>
       </div>
       <dl class="stats" id="stats"></dl>
     </div>
     <p class="ca-note wrap">Background: a forest-fire cellular automaton, running live.</p>
   </section>
 
+  <section id="map" class="section">
+    <div class="wrap">
+      <h2>Biological scale × management stage</h2>
+      <p class="section-lede">
+        Every package occupies a clear place in the six-stage adaptive ecological management loop across four biological scales. Click any package pill to jump straight to its catalogue card.
+      </p>
+      <div id="scale-map" class="scale-map-wrap"></div>
+    </div>
+  </section>
+
   <section id="guide" class="section">
     <div class="wrap">
       <h2>What do you want to do?</h2>
-      <p class="section-lede">Start from the task. Each answer jumps to the package in the catalogue below.</p>
+      <p class="section-lede">Start from the scientific or management task. Each answer jumps to the relevant package cards below.</p>
       <ul class="tasks" id="tasks"></ul>
     </div>
   </section>
@@ -79,9 +93,9 @@
     <div class="wrap">
       <h2>The packages</h2>
       <p class="section-lede">
-        Grouped into six families. Within a family, packages are tagged by the
-        role they play, so you can tell a modeling tool from the shared
-        foundation beneath it.
+        Grouped into eight ecological and decision-science families. Within each family,
+        packages are tagged by role, version, CI status, and cross-package weakdep extensions —
+        following ADR 0009 (lean, Catlab-free numerical cores with optional categorical layers).
       </p>
     </div>
 
@@ -118,29 +132,69 @@
     </div>
   </section>
 
+  <section id="matrix" class="section">
+    <div class="wrap">
+      <h2>Compatibility, CI &amp; weakdep extension matrix</h2>
+      <p class="section-lede">
+        Auto-generated directly from every package's <code>Project.toml</code> and GitHub Actions workflow.
+        All 55 Julia packages target <strong>Julia 1.13</strong> and expose zero-overwrite weak-dependency extensions so you only pay for the bridges you load.
+      </p>
+      <div class="matrix-controls">
+        <div class="chips" id="matrix-chips" role="group" aria-label="Filter compatibility matrix"></div>
+        <span class="matrix-count muted" id="matrix-count"></span>
+      </div>
+      <div class="matrix-scroll">
+        <table class="matrix-table" id="matrix-table">
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Version</th>
+              <th>Julia</th>
+              <th>Architecture</th>
+              <th>CI</th>
+              <th>Docs</th>
+              <th>ecorecipes weakdep extensions</th>
+              <th>External weakdeps</th>
+            </tr>
+          </thead>
+          <tbody id="matrix-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section id="install" class="section">
     <div class="wrap two-col">
       <div>
-        <h2>Installing a package</h2>
+        <h2>Installing packages</h2>
         <p>
-          Most ecorecipes packages are not yet in Julia's General registry, so
-          install them straight from GitHub. Every card above has a
-          <em>Copy install</em> button that puts the right command on your
-          clipboard.
+          The easiest way to install any combination of ecorecipes packages on
+          <strong>Julia 1.13+</strong> is to add the General-compatible
+          <a href="https://github.com/ecorecipes/EcorecipesRegistry"><code>EcorecipesRegistry</code></a>
+          once. After that, <code>Pkg.add("PackageName")</code> resolves all internal
+          ecorecipes dependencies automatically.
         </p>
         <p>
-          Packages in the same family depend on one another. If the package
-          manager cannot find a dependency, add the family's foundation
-          package the same way first.
+          Prefer installing a single package without adding the registry? Every Julia card
+          above has a <em>Copy install</em> button for direct GitHub URL installation.
         </p>
       </div>
-      <div>
+      <div class="install-stack">
         <div class="code">
-          <div class="code-head"><span>Julia REPL</span><button type="button" class="copy" data-copy-from="install-example">Copy</button></div>
-<pre id="install-example"><code>using Pkg
-Pkg.add(url="https://github.com/ecorecipes/MatrixProjectionModels.jl")
+          <div class="code-head"><span>Recommended — via EcorecipesRegistry (Julia 1.13+)</span><button type="button" class="copy" data-copy-from="install-registry">Copy</button></div>
+<pre id="install-registry"><code>using Pkg
+Pkg.Registry.add("General")
+Pkg.Registry.add(url="https://github.com/ecorecipes/EcorecipesRegistry")
 
-using MatrixProjectionModels</code></pre>
+Pkg.add(["ConservationPlanning", "AdaptiveManagement", "DecisionAnalysis"])
+using ConservationPlanning</code></pre>
+        </div>
+        <div class="code">
+          <div class="code-head"><span>Single-package direct URL install</span><button type="button" class="copy" data-copy-from="install-example">Copy</button></div>
+<pre id="install-example"><code>using Pkg
+Pkg.add(url="https://github.com/ecorecipes/LandscapeDisturbance.jl")
+
+using LandscapeDisturbance</code></pre>
         </div>
       </div>
     </div>
@@ -150,13 +204,14 @@ using MatrixProjectionModels</code></pre>
 <footer class="site-footer">
   <div class="wrap foot">
     <p>
-      <strong>ecorecipes</strong> is a collection of models and tools for ecological modeling.
-      Source for this site and all packages is on <a href="https://github.com/ecorecipes">GitHub</a>.
+      <strong>ecorecipes</strong> is an open-source Julia ecosystem for ecological modeling, resilience, conservation planning, and decision analysis.
+      Source for this site, <a href="https://github.com/ecorecipes/EcorecipesRegistry">EcorecipesRegistry</a>, and all packages is on <a href="https://github.com/ecorecipes">GitHub</a>.
     </p>
     <p class="muted">Found a mistake, or a package missing from the guide? <a href="https://github.com/ecorecipes/ecorecipes.github.io/issues">Open an issue</a>.</p>
   </div>
 </footer>
 
+<script src="assets/matrix.js"></script>
 <script src="assets/packages.js"></script>
 <script src="assets/app.js"></script>
 </body>

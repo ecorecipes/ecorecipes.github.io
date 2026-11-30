@@ -2,6 +2,7 @@
   "use strict";
 
   var DATA = window.ECORECIPES;
+  var MATRIX = window.ECORECIPES_MATRIX || {};
   var ORG = DATA.org;
   var GH = "https://github.com/" + ORG + "/";
   var DOCS = "https://" + ORG + ".github.io/";
@@ -11,7 +12,7 @@
   var roleById = {};
   DATA.ROLES.forEach(function (r, i) { roleById[r.id] = { label: r.label, order: i, hint: r.hint }; });
 
-  var state = { q: "", family: null, role: null };
+  var state = { q: "", family: null, role: null, matrixFilter: "all" };
 
   /* ---------- tiny DOM helpers ---------- */
   function h(tag, attrs) {
@@ -51,8 +52,23 @@
     copy: "M9 9h11v11H9zM5 15H4V4h11v1",
   };
 
+  function isJuliaPkg(p) {
+    return !p.lang || p.lang === "Julia";
+  }
+
   function installCommand(p) {
+    if (p.name === "EcorecipesRegistry") {
+      return 'using Pkg; Pkg.Registry.add(url="' + GH + 'EcorecipesRegistry")';
+    }
     return 'using Pkg; Pkg.add(url="' + GH + p.name + '")';
+  }
+
+  function ciBadgeUrl(name, wf) {
+    return GH + name + "/actions/workflows/" + encodeURIComponent(wf) + "/badge.svg";
+  }
+
+  function ciActionsUrl(name, wf) {
+    return GH + name + "/actions/workflows/" + encodeURIComponent(wf);
   }
 
   function copyText(text, btn, done) {
@@ -72,19 +88,20 @@
     } else fallback();
   }
 
-  /* ---------- package link (used by tasks, chooser, see-also) ---------- */
-  function pkgLink(name) {
+  /* ---------- package link (used by tasks, map, chooser, matrix, see-also) ---------- */
+  function pkgLink(name, shortLabel) {
     var p = byName[name];
+    var label = shortLabel ? name.replace(/\.jl$/, "") : name;
     return h("a", {
       class: "pkg-link", href: "#" + anchorId(name), "data-family": p ? p.family : null,
+      title: name,
       onclick: function (e) { e.preventDefault(); reveal(name); },
-      text: name,
+      text: label,
     });
   }
 
   function reveal(name) {
     if (!byName[name]) return;
-    // Make sure the target is not filtered out, then scroll to it.
     state.q = ""; state.family = null; state.role = null;
     $("q").value = "";
     applyFilters();
@@ -99,33 +116,63 @@
 
   /* ---------- cards ---------- */
   function card(p) {
-    var isJulia = !p.lang || p.lang === "Julia";
+    var isJulia = isJuliaPkg(p);
+    var m = MATRIX[p.name];
     var base = p.name.replace(/\.jl$/, "");
     var title = h("a", { href: p.docs ? DOCS + p.name + "/" : GH + p.name }, base,
       /\.jl$/.test(p.name) ? h("span", { class: "ext", text: ".jl" }) : null);
+
+    var badges = [
+      h("span", { class: "role", text: roleById[p.role].label, title: roleById[p.role].hint }),
+    ];
+    if (m && m.version && m.version !== "?") {
+      badges.push(h("span", { class: "badge mono", text: "v" + m.version }));
+    }
+    if (m && m.lean) {
+      badges.push(h("span", { class: "badge accent", text: "Lean 4", title: "Includes audited Lean 4 formal proofs" }));
+    }
+    if (m && m.catlab) {
+      badges.push(h("span", { class: "badge", text: "Catlab" }));
+    }
+    if (!isJulia) {
+      badges.push(h("span", { class: "badge", text: p.lang }));
+    }
+    if (p.fork) {
+      badges.push(h("span", { class: "badge", text: "Fork" }));
+    }
+
+    var extRow = null;
+    if (m && m.ecoWeak && m.ecoWeak.length) {
+      var list = h("div", { class: "card-exts" }, h("span", { class: "ext-label", text: "Extends:" }));
+      m.ecoWeak.forEach(function (dep) {
+        list.appendChild(pkgLink(dep, true));
+      });
+      extRow = list;
+    }
 
     var actions = h("div", { class: "card-actions" },
       p.docs
         ? h("a", { href: DOCS + p.name + "/" }, icon(ICON.book), "Docs")
         : h("span", { class: "no-docs", text: "README only" }),
       h("a", { href: GH + p.name }, icon(ICON.code), "Source"),
-      isJulia
+      m && m.ci
+        ? h("a", { class: "ci-pill", href: ciActionsUrl(p.name, m.ci), title: "GitHub Actions CI status" },
+            h("img", { src: ciBadgeUrl(p.name, m.ci), alt: p.name + " CI", loading: "lazy", height: "18" }))
+        : null,
+      (isJulia || p.name === "EcorecipesRegistry")
         ? h("button", {
             type: "button", class: "copy-install", title: installCommand(p),
             onclick: function (e) { copyText(installCommand(p), e.currentTarget); },
-          }, icon(ICON.copy), "Copy install")
+          }, icon(ICON.copy), p.name === "EcorecipesRegistry" ? "Copy registry" : "Copy install")
         : null
     );
 
     return h("article", { class: "card", id: anchorId(p.name), "data-family": p.family, "data-name": p.name },
-      h("div", { class: "card-top" },
-        h("span", { class: "role", text: roleById[p.role].label, title: roleById[p.role].hint }),
-        !isJulia ? h("span", { class: "badge", text: p.lang }) : null,
-        p.fork ? h("span", { class: "badge", text: "Fork" }) : null
-      ),
+      h.apply(null, ["div", { class: "card-top" }].concat(badges)),
       h("h4", null, title),
       p.pkg ? h("p", { class: "aka" }, "Package name: ", h("code", { text: p.pkg })) : null,
       h("p", { class: "blurb", text: p.blurb }),
+      extRow,
       actions
     );
   }
@@ -143,7 +190,45 @@
     return h("figure", { class: "chooser" }, h("figcaption", { text: c.caption }), table);
   }
 
-  /* ---------- render ---------- */
+  /* ---------- Biological Scale × Management Stage map ---------- */
+  function renderScaleMap() {
+    var container = $("scale-map");
+    if (!container || !DATA.SCALE_MAP) return;
+    var sm = DATA.SCALE_MAP;
+    var theadRow = h("tr", null, h("th", { scope: "col", text: "Biological scale" }));
+    sm.stages.forEach(function (st) {
+      theadRow.appendChild(h("th", { scope: "col", text: st }));
+    });
+    var tbody = h("tbody");
+    sm.rows.forEach(function (r) {
+      var tr = h("tr", null,
+        h("th", { scope: "row" },
+          h("span", { class: "scale-name", text: r.scale }),
+          h("span", { class: "scale-hint", text: r.hint })
+        )
+      );
+      r.cells.forEach(function (cellPkgs) {
+        var td = h("td");
+        var stack = h("div", { class: "cell-pills" });
+        cellPkgs.forEach(function (name) {
+          stack.appendChild(pkgLink(name, true));
+        });
+        td.appendChild(stack);
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    container.appendChild(
+      h("figure", { class: "scale-figure" },
+        h("div", { class: "scale-scroll" },
+          h("table", { class: "scale-table" }, h("thead", null, theadRow), tbody)
+        ),
+        h("figcaption", { text: sm.caption })
+      )
+    );
+  }
+
+  /* ---------- render families & tasks & chips & stats ---------- */
   function renderFamilies() {
     var root = $("families");
     DATA.FAMILIES.forEach(function (f) {
@@ -200,14 +285,95 @@
   }
 
   function renderStats() {
-    var n = DATA.PACKAGES.length;
-    var docs = DATA.PACKAGES.filter(function (p) { return p.docs; }).length;
-    var stats = [[n, "repositories"], [DATA.FAMILIES.length, "families"], [docs, "with online docs"]];
+    var juliaPkgs = DATA.PACKAGES.filter(isJuliaPkg);
+    var nJulia = juliaPkgs.length;
+    var docs = juliaPkgs.filter(function (p) { return p.docs; }).length;
+    var mKeys = Object.keys(MATRIX);
+    var bridges = mKeys.reduce(function (acc, k) { return acc + (MATRIX[k].ecoWeak ? MATRIX[k].ecoWeak.length : 0); }, 0);
+    var leanCount = mKeys.filter(function (k) { return MATRIX[k].lean; }).length;
+    var stats = [
+      [nJulia, "Julia 1.13 packages"],
+      [docs + "/" + nJulia, "online manuals"],
+      [bridges, "weakdep bridges"],
+      [leanCount, "Lean 4 proof suites"],
+    ];
     var dl = $("stats");
     stats.forEach(function (s) {
       dl.appendChild(h("div", null, h("dt", { text: s[1] }), h("dd", { text: String(s[0]) })));
     });
-    document.querySelectorAll('[data-stat="packages"]').forEach(function (el) { el.textContent = n; });
+    document.querySelectorAll('[data-stat="julia"]').forEach(function (el) { el.textContent = String(nJulia); });
+    document.querySelectorAll('[data-stat="packages"]').forEach(function (el) { el.textContent = String(DATA.PACKAGES.length); });
+  }
+
+  /* ---------- compatibility & weakdep matrix ---------- */
+  function renderMatrix() {
+    var body = $("matrix-body");
+    var chips = $("matrix-chips");
+    if (!body || !chips) return;
+
+    var names = Object.keys(MATRIX).sort();
+    var filters = [
+      { id: "all", label: "All Julia", fn: function () { return true; } },
+      { id: "catlab-free", label: "ADR 0009 Catlab-free", fn: function (m) { return !m.catlab; } },
+      { id: "catlab", label: "Catlab / GATlab", fn: function (m) { return m.catlab; } },
+      { id: "weak", label: "With weakdep bridges", fn: function (m) { return m.ecoWeak.length > 0 || m.extWeak.length > 0; } },
+      { id: "lean", label: "With Lean 4 proofs", fn: function (m) { return m.lean; } },
+    ];
+
+    function paint() {
+      body.textContent = "";
+      var active = filters.filter(function (f) { return f.id === state.matrixFilter; })[0] || filters[0];
+      var shown = 0;
+      names.forEach(function (name) {
+        var m = MATRIX[name];
+        if (!active.fn(m)) return;
+        shown++;
+        var arch = h("div", { class: "arch-pills" },
+          h("span", { class: m.catlab ? "badge" : "badge accent", text: m.catlab ? "Catlab" : "Catlab-free" }),
+          m.catlabWeak ? h("span", { class: "badge", text: "+Catlab ext" }) : null,
+          m.lean ? h("span", { class: "badge accent", text: "Lean 4" }) : null
+        );
+        var ecoCell = h("div", { class: "cell-pills" });
+        if (m.ecoWeak.length) {
+          m.ecoWeak.forEach(function (dep) { ecoCell.appendChild(pkgLink(dep, true)); });
+        } else {
+          ecoCell.appendChild(h("span", { class: "muted", text: "—" }));
+        }
+        var extCell = h("div", { class: "cell-pills" });
+        if (m.extWeak.length) {
+          m.extWeak.forEach(function (w) { extCell.appendChild(h("span", { class: "badge mono", text: w })); });
+        } else {
+          extCell.appendChild(h("span", { class: "muted", text: "—" }));
+        }
+        body.appendChild(h("tr", null,
+          h("td", null, pkgLink(name, false)),
+          h("td", { class: "mono", text: "v" + m.version }),
+          h("td", { class: "mono", text: m.julia }),
+          h("td", null, arch),
+          h("td", null, m.ci
+            ? h("a", { href: ciActionsUrl(name, m.ci) },
+                h("img", { src: ciBadgeUrl(name, m.ci), alt: name + " CI", loading: "lazy", height: "18" }))
+            : h("span", { class: "muted", text: "—" })),
+          h("td", null, h("a", { href: DOCS + name + "/", text: "Manual" })),
+          h("td", null, ecoCell),
+          h("td", null, extCell)
+        ));
+      });
+      $("matrix-count").textContent = "Showing " + shown + " of " + names.length + " Julia packages";
+      chips.querySelectorAll(".chip").forEach(function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset.value === state.matrixFilter));
+      });
+    }
+
+    filters.forEach(function (f) {
+      var n = names.filter(function (k) { return f.fn(MATRIX[k]); }).length;
+      chips.appendChild(h("button", {
+        type: "button", class: "chip", "data-value": f.id,
+        "aria-pressed": String(f.id === state.matrixFilter),
+        onclick: function () { state.matrixFilter = f.id; paint(); },
+      }, f.label, h("span", { class: "n", text: String(n) })));
+    });
+    paint();
   }
 
   /* ---------- filtering ---------- */
@@ -215,8 +381,10 @@
     if (state.family && p.family !== state.family) return false;
     if (state.role && p.role !== state.role) return false;
     if (!terms.length) return true;
+    var m = MATRIX[p.name];
+    var extra = m ? (" " + m.ecoWeak.join(" ") + " " + m.extWeak.join(" ") + (m.lean ? " lean4" : "")) : "";
     var hay = (p.name + " " + (p.pkg || "") + " " + p.blurb + " " + (p.tags || "") + " " +
-      roleById[p.role].label + " " + (p.lang || "Julia")).toLowerCase();
+      roleById[p.role].label + " " + (p.lang || "Julia") + extra).toLowerCase();
     return terms.every(function (t) { return hay.indexOf(t) !== -1; });
   }
 
@@ -249,7 +417,7 @@
 
   /* ---------- repositories not yet in the catalogue ---------- */
   function checkUncatalogued() {
-    var KEY = "ecorecipes-repos-v1";
+    var KEY = "ecorecipes-repos-v2";
     function show(repos) {
       var hidden = DATA.HIDDEN || [];
       var extra = repos.filter(function (r) {
@@ -378,9 +546,11 @@
 
   /* ---------- init ---------- */
   renderStats();
+  renderScaleMap();
   renderTasks();
   renderChips();
   renderFamilies();
+  renderMatrix();
   applyFilters();
   initTheme();
   heroCA();
@@ -402,7 +572,6 @@
     btn.addEventListener("click", function () { copyText($(btn.dataset.copyFrom).textContent, btn); });
   });
 
-  // Deep links: #pkg-Name highlights the card once rendered.
   if (/^#pkg-/.test(location.hash)) {
     var target = document.getElementById(location.hash.slice(1));
     if (target) { target.scrollIntoView({ block: "center" }); target.classList.add("flash"); }

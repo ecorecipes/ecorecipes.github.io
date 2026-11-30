@@ -1,17 +1,27 @@
 # ecorecipes.github.io
 
-The landing page for the [ecorecipes](https://github.com/ecorecipes) organization: a guide to the packages in the ecosystem, grouped by family and searchable by task.
+The landing page and ecosystem portal for the [ecorecipes](https://github.com/ecorecipes) organization: a 55-package Julia 1.13 guide organized by biological scale × management stage, family, task, and cross-package weak-dependency extensions.
 
-It is a static site with no build step. GitHub Pages serves the repository root as is.
+It is a static site with no frontend build step. GitHub Pages serves the repository root as is.
 
 ## Layout
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Page structure and static copy |
-| `assets/packages.js` | **The catalogue**: families, roles, packages and the "What do you want to do?" entries |
-| `assets/app.js` | Rendering, search and filters, hero animation |
+| `index.html` | Page structure, Scale × Stage map, Matrix, and `EcorecipesRegistry` install guide |
+| `assets/packages.js` | **The catalogue**: families, roles, packages, Scale × Stage map, and task guide |
+| `assets/matrix.js` | Auto-generated metadata (versions, Julia compat, CI workflows, Lean 4 proofs, weakdep extensions) |
+| `assets/app.js` | Rendering, search/filters, Scale × Stage map, compatibility matrix, and hero CA animation |
 | `assets/style.css` | Styles, including light and dark themes |
+| `scripts/build_matrix.py` | Regenerates `assets/matrix.js` directly from local `*.jl/Project.toml` checkouts |
+
+## Refreshing the compatibility & extension matrix
+
+From a workspace containing local clones of the `ecorecipes` Julia repositories:
+
+```sh
+python3 scripts/build_matrix.py /path/to/workspace
+```
 
 ## Adding or editing a package
 
@@ -28,9 +38,9 @@ Edit `assets/packages.js` and add an entry to `PACKAGES`:
 },
 ```
 
-Optionally add a line to `TASKS` so it appears in the task guide. Counts, filter chips and statistics update themselves.
+Optionally add entries to `SCALE_MAP` and `TASKS`, then re-run `scripts/build_matrix.py`. Counts, filter chips, CI badges, and weakdep extension tables update automatically.
 
-Public repositories that exist in the organization but are missing from the catalogue are detected in the browser and listed under "New on GitHub" at the bottom of the page, so nothing is invisible while the catalogue catches up. To keep a public repository off the page entirely, add its name to `HIDDEN` in `assets/packages.js`.
+Public repositories that exist in the organization but are missing from the catalogue are detected in the browser and listed under "New on GitHub" at the bottom of the page. To keep a public repository off the page, add its name to `HIDDEN` in `assets/packages.js`.
 
 ## Previewing locally
 
@@ -42,4 +52,4 @@ then open <http://localhost:8000>.
 
 ## Deploying
 
-This repository must be named `ecorecipes.github.io` for GitHub to serve it at <https://ecorecipes.github.io/>. Pushing to `main` publishes the site (Settings → Pages → Deploy from a branch → `main` / root).
+GitHub Pages serves `main` / root at <https://ecorecipes.github.io/>.
