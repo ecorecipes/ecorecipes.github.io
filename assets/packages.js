@@ -330,7 +330,7 @@ window.ECORECIPES = {
       role: "foundation",
       docs: true,
       blurb:
-        "Catlab-free resilience, stability, and provenance core dispatching on matrix meaning: 27 stability metrics, Kronecker/lumping bounds, Tuljapurkar growth, universal coarsening certificates, and naturality harnesses.",
+        "Resilience, stability, and provenance core dispatching on matrix meaning: 27 stability metrics, Kronecker/lumping bounds, Tuljapurkar growth, universal coarsening certificates, and naturality harnesses.",
       tags: "resilience stability reactivity invariability lumping provenance ledger naturality core foundation",
     },
 
@@ -525,7 +525,7 @@ window.ECORECIPES = {
       role: "foundation",
       docs: true,
       blurb:
-        "Finite state spaces and exact-preserving stochastic kernels (including Bayesian inversion): the lightweight, Catlab-free numerical base of the graphical-model and decision stack, verified in Lean 4.",
+        "Finite state spaces and exact-preserving stochastic kernels (including Bayesian inversion): the lightweight numerical base of the graphical-model and decision stack, verified in Lean 4.",
       tags: "kernel stochastic matrix probability bayes inversion lean foundation",
     },
 

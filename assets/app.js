@@ -314,10 +314,9 @@
     var names = Object.keys(MATRIX).sort();
     var filters = [
       { id: "all", label: "All Julia", fn: function () { return true; } },
-      { id: "catlab-free", label: "ADR 0009 Catlab-free", fn: function (m) { return !m.catlab; } },
-      { id: "catlab", label: "Catlab / GATlab", fn: function (m) { return m.catlab; } },
       { id: "weak", label: "With weakdep bridges", fn: function (m) { return m.ecoWeak.length > 0 || m.extWeak.length > 0; } },
       { id: "lean", label: "With Lean 4 proofs", fn: function (m) { return m.lean; } },
+      { id: "catlab", label: "Catlab / GATlab", fn: function (m) { return m.catlab; } },
     ];
 
     function paint() {
@@ -328,11 +327,12 @@
         var m = MATRIX[name];
         if (!active.fn(m)) return;
         shown++;
-        var arch = h("div", { class: "arch-pills" },
-          h("span", { class: m.catlab ? "badge" : "badge accent", text: m.catlab ? "Catlab" : "Catlab-free" }),
-          m.catlabWeak ? h("span", { class: "badge", text: "+Catlab ext" }) : null,
-          m.lean ? h("span", { class: "badge accent", text: "Lean 4" }) : null
-        );
+        var archBadges = [];
+        if (m.catlab) archBadges.push(h("span", { class: "badge", text: "Catlab" }));
+        if (m.catlabWeak) archBadges.push(h("span", { class: "badge", text: "+Catlab ext" }));
+        if (m.lean) archBadges.push(h("span", { class: "badge accent", text: "Lean 4" }));
+        if (!archBadges.length) archBadges.push(h("span", { class: "muted", text: "—" }));
+        var arch = h.apply(null, ["div", { class: "arch-pills" }].concat(archBadges));
         var ecoCell = h("div", { class: "cell-pills" });
         if (m.ecoWeak.length) {
           m.ecoWeak.forEach(function (dep) { ecoCell.appendChild(pkgLink(dep, true)); });
