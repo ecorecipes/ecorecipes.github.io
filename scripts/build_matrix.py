@@ -83,8 +83,8 @@ def main():
     for pt in sorted(glob.glob(os.path.join(workspace, "*.jl", "Project.toml"))):
         repo_dir = os.path.dirname(pt)
         repo = os.path.basename(repo_dir)
-        # Skip private repo AcceleratedAdaptation.jl if present
-        if repo == "AcceleratedAdaptation.jl":
+        # Skip private / non-ecorecipes repos if present locally
+        if repo in ("AcceleratedAdaptation.jl", "AlgebraicGames.jl"):
             continue
         info = parse_project_toml(pt)
         if not info["name"]:

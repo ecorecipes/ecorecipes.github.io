@@ -594,12 +594,21 @@ window.ECORECIPES = {
       tags: "catlab cospan compose decision stratify influence diagram lean",
     },
     {
+      name: "CategoricalEcology.jl",
+      family: "decision",
+      role: "categorical",
+      docs: true,
+      blurb:
+        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, and Lean 4.30 formal-verification companion across Waves 1–3 via 14 zero-overwrite weakdep extensions and 6 machine-checked certificate schemas.",
+      tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf coalgebra lean certificate",
+    },
+    {
       name: "EcologicalInterfaces.jl",
       family: "decision",
       role: "foundation",
       docs: true,
       blurb:
-        "Zero-dependency shared interface vocabulary uniting the 55-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
+        "Zero-dependency shared interface vocabulary uniting the 56-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
       tags: "interface vocabulary verbs utility spatial trait foundation glue zero-dep",
     },
     {
@@ -609,7 +618,7 @@ window.ECORECIPES = {
       docs: false,
       lang: "Registry",
       blurb:
-        "General-compatible Julia package registry indexing all 55 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
+        "General-compatible Julia package registry indexing all 56 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
 
@@ -755,7 +764,7 @@ window.ECORECIPES = {
     { want: "Compute Value of Information (EVPI/EVPPI/EVSI), robust rules, or Lean-certified decisions", use: ["DecisionAnalysis.jl", "InfluenceDiagrams.jl"] },
     { want: "Optimize sequential adaptive management, POMDPs, harvest rules, or MSE", use: ["AdaptiveManagement.jl"] },
     { want: "Model socio-ecological games, fishery allocation, Ostrom CPRs, or PES/VCG auctions", use: ["SocioEcologicalGames.jl"] },
-    { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
+    { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalEcology.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
     { want: "Run NetLogo models headlessly or start from a published model zoo", use: ["NetLogo.jl", "ArkModelZoo.jl", "EcologicalBayesianNetworks.jl", "EcologicalCellularAutomata.jl"] },
   ],
 };

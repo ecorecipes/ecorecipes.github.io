@@ -197,7 +197,10 @@ window.ECORECIPES_MATRIX = {
       "FiniteKernels.jl",
       "MarkovCategories.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "BayesianNetworkLearning.jl",
+      "ExpertElicitation.jl"
+    ],
     "extWeak": [],
     "julia": "1.13",
     "lean": true,
@@ -241,13 +244,47 @@ window.ECORECIPES_MATRIX = {
       "ProjectionModels.jl",
       "ResilienceCore.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "BayesianNetworkLearning.jl",
+      "EcologicalMonitoring.jl",
+      "ExpertElicitation.jl"
+    ],
     "extWeak": [],
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalDecisionAnalysis",
     "version": "0.1.0",
     "vignettes": 8
+  },
+  "CategoricalEcology.jl": {
+    "catlab": true,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "ResilienceCore.jl"
+    ],
+    "ecoWeak": [
+      "AdaptiveManagement.jl",
+      "BayesianNetworkLearning.jl",
+      "BiodiversityMetrics.jl",
+      "CategoricalDecisionAnalysis.jl",
+      "ConservationPlanning.jl",
+      "EcologicalDistributionModels.jl",
+      "EcologicalMonitoring.jl",
+      "EcosystemEnergetics.jl",
+      "ExpertElicitation.jl",
+      "LandscapeConnectivity.jl",
+      "LandscapeDisturbance.jl",
+      "PopulationViability.jl",
+      "SocioEcologicalGames.jl",
+      "WildlifeEpidemiology.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": true,
+    "pkg": "CategoricalEcology",
+    "version": "0.1.0",
+    "vignettes": 0
   },
   "CategoricalInfluenceDiagrams.jl": {
     "catlab": true,
@@ -794,7 +831,11 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "FiniteKernels.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "BayesianNetworkLearning.jl",
+      "EcologicalMonitoring.jl",
+      "ExpertElicitation.jl"
+    ],
     "extWeak": [],
     "julia": "1.13",
     "lean": false,
