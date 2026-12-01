@@ -22,7 +22,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "AdaptiveManagement",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "Aeolis.jl": {
@@ -304,7 +304,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalDecisionAnalysis",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 8
   },
   "CategoricalEcology.jl": {
@@ -505,7 +505,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ConservationPlanning",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "ContinuousStatePopulationDynamics.jl": {
@@ -545,7 +545,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "DecisionAnalysis",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 45
   },
   "DominguezGarcia2019.jl": {
@@ -577,7 +577,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "DynamicalResilience",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "vignettes": 1
   },
   "EcologicalBayesianNetworks.jl": {
@@ -681,7 +681,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalDistributionModels",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "EcologicalInterfaces.jl": {
@@ -694,7 +694,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalInterfaces",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 0
   },
   "EcologicalMonitoring.jl": {
@@ -713,7 +713,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalMonitoring",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "EcosystemEnergetics.jl": {
@@ -734,7 +734,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcosystemEnergetics",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "EffectivePopulationSize.jl": {
@@ -756,7 +756,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EffectivePopulationSize",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "ExpertElicitation.jl": {
@@ -775,7 +775,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ExpertElicitation",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "FiniteKernels.jl": {
@@ -932,7 +932,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "LandscapeConnectivity",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "LandscapeDisturbance.jl": {
@@ -952,7 +952,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "LandscapeDisturbance",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "MarkovCategories.jl": {
@@ -1017,7 +1017,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "MatrixProjectionModels",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "vignettes": 24
   },
   "NetLogo.jl": {
@@ -1077,7 +1077,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "PhysiologicallyBasedDemographicModels",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "vignettes": 67
   },
   "PopulationViability.jl": {
@@ -1097,7 +1097,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "PopulationViability",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "PowderyMildew.jl": {
@@ -1129,7 +1129,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "StructuredPopulationCore",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "vignettes": 1
   },
   "QTLSim.jl": {
@@ -1167,7 +1167,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ResilienceCore",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 0
   },
   "SocioEcologicalGames.jl": {
@@ -1186,7 +1186,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "SocioEcologicalGames",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "VitalRateModels.jl": {
