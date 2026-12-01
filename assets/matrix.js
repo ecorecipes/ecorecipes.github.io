@@ -236,7 +236,7 @@ window.ECORECIPES_MATRIX = {
     "lean": false,
     "pkg": "BipartiteEcologicalNetworks",
     "version": "0.1.0",
-    "vignettes": 0
+    "vignettes": 3
   },
   "CategoricalBayesianNetworks.jl": {
     "catlab": true,
@@ -318,11 +318,13 @@ window.ECORECIPES_MATRIX = {
       "AdaptiveManagement.jl",
       "BayesianNetworkLearning.jl",
       "BiodiversityMetrics.jl",
+      "BipartiteEcologicalNetworks.jl",
       "CategoricalDecisionAnalysis.jl",
       "ConservationPlanning.jl",
       "EcologicalDistributionModels.jl",
       "EcologicalMonitoring.jl",
       "EcosystemEnergetics.jl",
+      "EffectivePopulationSize.jl",
       "ExpertElicitation.jl",
       "LandscapeConnectivity.jl",
       "LandscapeDisturbance.jl",
@@ -334,7 +336,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalEcology",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 0
   },
   "CategoricalInfluenceDiagrams.jl": {
@@ -711,7 +713,7 @@ window.ECORECIPES_MATRIX = {
     "lean": false,
     "pkg": "EffectivePopulationSize",
     "version": "0.1.0",
-    "vignettes": 0
+    "vignettes": 3
   },
   "ExpertElicitation.jl": {
     "catlab": false,
