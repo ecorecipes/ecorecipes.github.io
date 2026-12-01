@@ -32,7 +32,9 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "EcologicalInterfaces.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
     "extWeak": [
       "NCDatasets"
     ],
@@ -92,7 +94,9 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "EcologicalInterfaces.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
     "extWeak": [
       "MCMCChains",
       "Turing"
@@ -213,6 +217,26 @@ window.ECORECIPES_MATRIX = {
     "pkg": "BiodiversityMetrics",
     "version": "0.1.0",
     "vignettes": 3
+  },
+  "BipartiteEcologicalNetworks.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
+    "ecoWeak": [
+      "CommunityMatrices.jl",
+      "DecisionAnalysis.jl",
+      "FoodWebDynamics.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "BipartiteEcologicalNetworks",
+    "version": "0.1.0",
+    "vignettes": 0
   },
   "CategoricalBayesianNetworks.jl": {
     "catlab": true,
@@ -363,10 +387,13 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "BayesianNetworks.jl",
+      "EcologicalInterfaces.jl",
       "FiniteKernels.jl",
       "ResilienceCore.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
     "extWeak": [
       "Catlab"
     ],
@@ -383,7 +410,9 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "EcologicalInterfaces.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
     "extWeak": [
       "Agents",
       "Ark",
@@ -419,8 +448,11 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "DynamicalResilience.jl",
+      "EcologicalMonitoring.jl",
+      "IntegralProjectionModels.jl",
       "ProjectionModels.jl",
-      "ResilienceCore.jl"
+      "ResilienceCore.jl",
+      "WildlifeEpidemiology.jl"
     ],
     "ecoWeak": [
       "CategoricalPopulationDynamics.jl",
@@ -557,7 +589,10 @@ window.ECORECIPES_MATRIX = {
       "FiniteKernels.jl",
       "InfluenceDiagrams.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "BayesianNetworkLearning.jl",
+      "ExpertElicitation.jl"
+    ],
     "extWeak": [],
     "julia": "1.13",
     "lean": false,
@@ -613,7 +648,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalInterfaces",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 0
   },
   "EcologicalMonitoring.jl": {
@@ -655,6 +690,28 @@ window.ECORECIPES_MATRIX = {
     "pkg": "EcosystemEnergetics",
     "version": "0.1.0",
     "vignettes": 3
+  },
+  "EffectivePopulationSize.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
+    "ecoWeak": [
+      "DecisionAnalysis.jl",
+      "EcologicalMonitoring.jl",
+      "IntegralProjectionModels.jl",
+      "MatrixProjectionModels.jl",
+      "PopulationViability.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "EffectivePopulationSize",
+    "version": "0.1.0",
+    "vignettes": 0
   },
   "ExpertElicitation.jl": {
     "catlab": false,
@@ -718,7 +775,8 @@ window.ECORECIPES_MATRIX = {
     ],
     "ecoWeak": [
       "CausalLoopDiagrams.jl",
-      "CommunityMatrices.jl"
+      "CommunityMatrices.jl",
+      "DecisionAnalysis.jl"
     ],
     "extWeak": [
       "Catalyst"
@@ -1003,7 +1061,9 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "EcologicalInterfaces.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
     "extWeak": [],
     "julia": "1.13",
     "lean": false,
@@ -1015,7 +1075,9 @@ window.ECORECIPES_MATRIX = {
     "catlab": false,
     "catlabWeak": false,
     "ci": "CI.yml",
-    "ecoDeps": [],
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
     "ecoWeak": [],
     "extWeak": [],
     "julia": "1.13",
@@ -1031,7 +1093,9 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "EcologicalInterfaces.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "PopulationViability.jl"
+    ],
     "extWeak": [
       "Catlab"
     ],
@@ -1046,6 +1110,7 @@ window.ECORECIPES_MATRIX = {
     "catlabWeak": false,
     "ci": "CI.yml",
     "ecoDeps": [
+      "EcologicalInterfaces.jl",
       "ProjectionModels.jl"
     ],
     "ecoWeak": [],

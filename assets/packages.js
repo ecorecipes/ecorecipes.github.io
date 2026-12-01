@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 55-package Julia suite. Click any package to jump to its card.",
+    caption: "Every biological scale × management stage across the 59-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -120,9 +120,9 @@ window.ECORECIPES = {
         hint: "Physiology, genetics, disease, habitat",
         cells: [
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
-          ["EcologicalDistributionModels.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "VitalRateModels.jl"],
+          ["EcologicalDistributionModels.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "VitalRateModels.jl", "EffectivePopulationSize.jl"],
           ["WildlifeEpidemiology.jl", "PhysiologicallyBasedDemographicModels.jl", "QTLSim.jl", "Chytridiomycosis.jl", "PowderyMildew.jl"],
-          ["PopulationViability.jl", "EcosystemEnergetics.jl"],
+          ["PopulationViability.jl", "EffectivePopulationSize.jl", "EcosystemEnergetics.jl"],
           ["DecisionAnalysis.jl", "AdaptiveManagement.jl"],
           ["BayesianNetworks.jl", "BayesianNetworkLearning.jl", "InfluenceDiagrams.jl"],
         ],
@@ -132,23 +132,23 @@ window.ECORECIPES = {
         hint: "Demography, PVA, spread, harvest",
         cells: [
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
-          ["VitalRateModels.jl", "PartiallySpecifiedModels.jl", "CellularAutomataInference.jl"],
+          ["VitalRateModels.jl", "EffectivePopulationSize.jl", "PartiallySpecifiedModels.jl", "CellularAutomataInference.jl"],
           ["MatrixProjectionModels.jl", "IntegralProjectionModels.jl", "FiniteStatePopulationDynamics.jl", "ContinuousStatePopulationDynamics.jl", "IndividualBasedPopulationDynamics.jl", "AshDieback.jl"],
-          ["PopulationViability.jl", "ResilienceCore.jl", "DynamicalResilience.jl"],
+          ["PopulationViability.jl", "EffectivePopulationSize.jl", "ResilienceCore.jl", "DynamicalResilience.jl"],
           ["AdaptiveManagement.jl", "DecisionAnalysis.jl", "ConservationPlanning.jl"],
           ["CategoricalPopulationDynamics.jl", "CategoricalDecisionAnalysis.jl", "CategoricalInfluenceDiagrams.jl"],
         ],
       },
       {
         scale: "Communities",
-        hint: "Food webs, biodiversity, coexistence",
+        hint: "Food webs, bipartite/multilayer webs, biodiversity, coexistence",
         cells: [
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
           ["CommunityMatrices.jl", "EcologicalDistributionModels.jl", "BayesianNetworkLearning.jl"],
-          ["MatrixCommunityModels.jl", "FoodWebDynamics.jl", "WildlifeEpidemiology.jl", "ArkModelZoo.jl", "NetLogo.jl"],
-          ["BiodiversityMetrics.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl"],
+          ["MatrixCommunityModels.jl", "FoodWebDynamics.jl", "BipartiteEcologicalNetworks.jl", "WildlifeEpidemiology.jl", "ArkModelZoo.jl", "NetLogo.jl"],
+          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
-          ["SocioEcologicalGames.jl", "CategoricalBayesianNetworks.jl", "MarkovCategories.jl"],
+          ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalBayesianNetworks.jl", "MarkovCategories.jl"],
         ],
       },
       {
@@ -160,7 +160,7 @@ window.ECORECIPES = {
           ["EcosystemEnergetics.jl", "LandscapeConnectivity.jl", "LandscapeDisturbance.jl", "CellularAutomataCore.jl", "EcologicalCellularAutomata.jl", "Aeolis.jl"],
           ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
-          ["SocioEcologicalGames.jl", "CategoricalCellularAutomata.jl", "EcologicalInterfaces.jl"],
+          ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalEcology.jl", "CategoricalCellularAutomata.jl", "EcologicalInterfaces.jl"],
         ],
       },
     ],
@@ -219,8 +219,17 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Population Viability Analysis and eco-evolutionary conservation genetics: Dennis diffusion & state-space PVA, stochastic stage/Allee/catastrophe PVA, inbreeding extinction vortex, MVP, IUCN Criterion E, translocation, and Regan/Rout eradication stopping.",
-      tags: "pva dennis extinction vortex inbreeding genetics mvp iucn criterion e translocation eradication allee catastrophe",
+        "Population Viability Analysis and eco-evolutionary conservation genetics: Dennis diffusion & state-space PVA, stochastic stage/Allee/catastrophe PVA, pluggable inbreeding extinction vortex, moving-optimum evolutionary rescue, MVP, IUCN Criterion E, translocation, and Regan/Rout eradication stopping.",
+      tags: "pva dennis extinction vortex inbreeding genetics mvp iucn criterion e translocation eradication allee catastrophe evolutionary rescue",
+    },
+    {
+      name: "EffectivePopulationSize.jl",
+      family: "population",
+      role: "method",
+      docs: true,
+      blurb:
+        "Pluggable effective population size (N_e) and adaptive-potential core: temporal N_{e,V} (Waples/Nei–Tajima/Pollak/Jorde–Ryman), bias-corrected LD N_e, pedigree/GRM/ROH N_{e,I}, SFS/coalescent N_{e,C}, exact bottleneck retention Q_T, structured metapopulation eigenvalue N_e, Lande/Hansen–Houle evolvability, directional adaptive variance A(E), and coupled moving-optimum eco-evolutionary rescue.",
+      tags: "effective population size ne variance inbreeding ld waples pedigree grm sfs coalescent bottleneck metapopulation eigenvalue evolvability g-matrix adaptive potential evolutionary rescue",
     },
     {
       name: "VitalRateModels.jl",
@@ -276,8 +285,17 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Food-web structure and dynamics: niche-model and empirical webs, the allometric trophic network (ATN) bioenergetic model, community assembly, perturbation experiments, and sign diagrams.",
-      tags: "food web trophic atn allometric niche model bioenergetic predator prey",
+        "Food-web structure and dynamics: niche-model and empirical webs, the allometric trophic network (ATN) bioenergetic model, community assembly, perturbation experiments, sign diagrams, and DecisionAnalysis management scenarios.",
+      tags: "food web trophic atn allometric niche model bioenergetic predator prey decision analysis",
+    },
+    {
+      name: "BipartiteEcologicalNetworks.jl",
+      family: "community",
+      role: "method",
+      docs: true,
+      blurb:
+        "Bipartite, mutualistic, and multilayer ecological networks: NODF/WNODF nestedness with 5 null models, Blüthgen H₂' and d' specialization, Barber/Beckett LPAb+/DIRTLPAwb+ bipartite modularity, Bastolla/Rohr saturating mutualistic ODEs & Genz structural stability, Kéfi multilayer dynamics, and Mangal/Web-of-Life/GloBI empirical loaders.",
+      tags: "bipartite mutualistic multilayer network nodf wnodf nestedness h2 specialization modularity lpab kefi mangal web-of-life globi pollinator structural stability",
     },
     {
       name: "CommunityMatrices.jl",
@@ -377,7 +395,9 @@ window.ECORECIPES = {
       role: "data",
       docs: true,
       blurb:
-        "Fitting cellular automata to spatial-temporal data: adaptive Metropolis and data augmentation via AbstractMCMC, plus ABC-SMC via ABCdeZ.jl.",
+        "Fitting cellular automata to spatial-temporal data: SMC particle filtering, PMMH, Particle Gibbs (CSMC/PGAS), SMC², adaptive Metropolis, data augmentation, ABC-SMC, and direct CellularAutomataCore.Observation wiring.",
+      tags: "cellular automata inference smc particle filter pmmh particle gibbs pgas smc2 mcmc abc observation",
+    },
       tags: "inference mcmc abc smc calibration cellular automata spatial fitting",
     },
     {

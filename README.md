@@ -1,6 +1,6 @@
 # ecorecipes.github.io
 
-The landing page and ecosystem portal for the [ecorecipes](https://github.com/ecorecipes) organization: a 55-package Julia 1.13 guide organized by biological scale × management stage, family, task, and cross-package weak-dependency extensions.
+The landing page and ecosystem portal for the [ecorecipes](https://github.com/ecorecipes) organization: a 59-package Julia 1.13 guide organized by biological scale × management stage, family, task, and cross-package weak-dependency extensions.
 
 It is a static site with no frontend build step. GitHub Pages serves the repository root as is.
 
