@@ -398,8 +398,6 @@ window.ECORECIPES = {
         "Fitting cellular automata to spatial-temporal data: SMC particle filtering, PMMH, Particle Gibbs (CSMC/PGAS), SMC², adaptive Metropolis, data augmentation, ABC-SMC, and direct CellularAutomataCore.Observation wiring.",
       tags: "cellular automata inference smc particle filter pmmh particle gibbs pgas smc2 mcmc abc observation",
     },
-      tags: "inference mcmc abc smc calibration cellular automata spatial fitting",
-    },
     {
       name: "EcologicalCellularAutomata.jl",
       family: "spatial",
