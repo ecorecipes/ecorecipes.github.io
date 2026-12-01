@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 59-package Julia suite. Click any package to jump to its card.",
+    caption: "Every biological scale × management stage across the 60-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -160,7 +160,7 @@ window.ECORECIPES = {
           ["EcosystemEnergetics.jl", "LandscapeConnectivity.jl", "LandscapeDisturbance.jl", "CellularAutomataCore.jl", "EcologicalCellularAutomata.jl", "Aeolis.jl"],
           ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
-          ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalEcology.jl", "CategoricalCellularAutomata.jl", "EcologicalInterfaces.jl"],
+          ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalEcology.jl", "CategoricalCellularAutomata.jl", "EcologicalInterfaces.jl", "EcologicalCaseStudies.jl"],
         ],
       },
     ],
@@ -671,6 +671,15 @@ window.ECORECIPES = {
 
     /* ---------- 8. Wildlife disease, domain systems & ports ---------- */
     {
+      name: "EcologicalCaseStudies.jl",
+      family: "cases",
+      role: "zoo",
+      docs: true,
+      blurb:
+        "14 literature-backed, full-loop ecological case studies across 23 ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance) with 329 verified BibTeX references and explicit knowledge-gap VOI.",
+      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria",
+    },
+    {
       name: "WildlifeEpidemiology.jl",
       family: "cases",
       role: "method",
@@ -792,6 +801,6 @@ window.ECORECIPES = {
     { want: "Optimize sequential adaptive management, POMDPs, harvest rules, or MSE", use: ["AdaptiveManagement.jl"] },
     { want: "Model socio-ecological games, mean-field equilibria, fishery allocation, Ostrom CPRs, or PES/VCG auctions", use: ["SocioEcologicalGames.jl", "AlgebraicGames.jl"] },
     { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalEcology.jl", "AlgebraicGames.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
-    { want: "Run NetLogo models headlessly or start from a published model zoo", use: ["NetLogo.jl", "ArkModelZoo.jl", "EcologicalBayesianNetworks.jl", "EcologicalCellularAutomata.jl"] },
+    { want: "Run NetLogo models headlessly or start from a published model zoo or full-loop case study", use: ["EcologicalCaseStudies.jl", "NetLogo.jl", "ArkModelZoo.jl", "EcologicalBayesianNetworks.jl", "EcologicalCellularAutomata.jl"] },
   ],
 };
