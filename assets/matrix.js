@@ -776,7 +776,7 @@ window.ECORECIPES_MATRIX = {
     "lean": false,
     "pkg": "ExpertElicitation",
     "version": "0.1.2",
-    "vignettes": 3
+    "vignettes": 4
   },
   "FiniteKernels.jl": {
     "catlab": false,
