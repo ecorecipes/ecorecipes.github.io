@@ -643,8 +643,8 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.1.1",
-    "vignettes": 14
+    "version": "0.1.2",
+    "vignettes": 15
   },
   "EcologicalCellularAutomata.jl": {
     "catlab": false,
