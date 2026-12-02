@@ -545,7 +545,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "DecisionAnalysis",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 45
   },
   "DominguezGarcia2019.jl": {
@@ -643,7 +643,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 15
   },
   "EcologicalCellularAutomata.jl": {
