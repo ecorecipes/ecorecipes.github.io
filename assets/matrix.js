@@ -22,7 +22,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "AdaptiveManagement",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "Aeolis.jl": {
@@ -41,7 +41,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "Aeolis",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 15
   },
   "AlgebraicGames.jl": {
@@ -104,7 +104,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "AshDieback",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 7
   },
   "BayesianAdditiveRegressionTrees.jl": {
@@ -144,7 +144,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "BayesianNetworkFormats",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "BayesianNetworkInference.jl": {
@@ -160,7 +160,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "BayesianNetworkInference",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 6
   },
   "BayesianNetworkLearning.jl": {
@@ -196,7 +196,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "BayesianNetworks",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 5
   },
   "BiodiversityMetrics.jl": {
@@ -256,7 +256,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalBayesianNetworks",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "CategoricalCellularAutomata.jl": {
@@ -274,7 +274,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalCellularAutomata",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 15
   },
   "CategoricalDecisionAnalysis.jl": {
@@ -358,7 +358,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalInfluenceDiagrams",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 6
   },
   "CategoricalPopulationDynamics.jl": {
@@ -380,7 +380,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalPopulationDynamics",
-    "version": "0.1.7",
+    "version": "0.1.8",
     "vignettes": 28
   },
   "CausalLoopDiagrams.jl": {
@@ -402,7 +402,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CausalLoopDiagrams",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 2
   },
   "CellularAutomataCore.jl": {
@@ -426,7 +426,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "CellularAutomataCore",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 17
   },
   "CellularAutomataInference.jl": {
@@ -467,7 +467,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "Chytridiomycosis",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "vignettes": 11
   },
   "CommunityMatrices.jl": {
@@ -485,7 +485,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "CommunityMatrices",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "vignettes": 3
   },
   "ConservationPlanning.jl": {
@@ -545,7 +545,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "DecisionAnalysis",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "vignettes": 45
   },
   "DominguezGarcia2019.jl": {
@@ -561,7 +561,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "DominguezGarcia2019",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 6
   },
   "DynamicalResilience.jl": {
@@ -599,7 +599,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalBayesianNetworks",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 10
   },
   "EcologicalCaseStudies.jl": {
@@ -643,7 +643,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.1.3",
+    "version": "0.1.5",
     "vignettes": 15
   },
   "EcologicalCellularAutomata.jl": {
@@ -659,7 +659,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCellularAutomata",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 36
   },
   "EcologicalDistributionModels.jl": {
@@ -885,7 +885,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "InfluenceDiagrams",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 6
   },
   "IntegralProjectionModels.jl": {
@@ -971,7 +971,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "MarkovCategories",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 1
   },
   "MatrixCommunityModels.jl": {
@@ -994,7 +994,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "MatrixCommunityModels",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "vignettes": 35
   },
   "MatrixProjectionModels.jl": {
@@ -1148,7 +1148,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "QTLSim",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 14
   },
   "ResilienceCore.jl": {

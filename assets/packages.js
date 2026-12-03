@@ -676,8 +676,8 @@ window.ECORECIPES = {
       role: "zoo",
       docs: true,
       blurb:
-        "15 literature-backed, full-loop ecological case studies across 23 ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, and observable outcomes vs latent resilience side-effects) with 338 verified BibTeX references, ResilienceSideEffectAudit guardrails, and explicit knowledge-gap VOI.",
-      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost",
+        "15 literature-backed, full-loop ecological case studies across 23 ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, and observable outcomes vs latent resilience side-effects) with 338 verified BibTeX references, ResilienceSideEffectAudit guardrails, Lean 4.30 guardrail-certificate export, IDEA/mc2d 2D Monte Carlo epistemic VOI, and explicit knowledge-gap VOI.",
+      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation",
     },
     {
       name: "WildlifeEpidemiology.jl",
