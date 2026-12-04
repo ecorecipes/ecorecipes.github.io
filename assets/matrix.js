@@ -22,7 +22,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "AdaptiveManagement",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 3
   },
   "Aeolis.jl": {
@@ -106,6 +106,27 @@ window.ECORECIPES_MATRIX = {
     "pkg": "AshDieback",
     "version": "0.1.1",
     "vignettes": 7
+  },
+  "AssistedAdaptationDesign.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl",
+      "EffectivePopulationSize.jl"
+    ],
+    "ecoWeak": [
+      "DecisionAnalysis.jl",
+      "ModelProvenance.jl",
+      "PopulationViability.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "AssistedAdaptationDesign",
+    "version": "0.1.0",
+    "vignettes": 3
   },
   "BayesianAdditiveRegressionTrees.jl": {
     "catlab": false,
@@ -505,7 +526,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ConservationPlanning",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "ContinuousStatePopulationDynamics.jl": {
@@ -545,7 +566,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "DecisionAnalysis",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "vignettes": 45
   },
   "DominguezGarcia2019.jl": {
@@ -572,12 +593,14 @@ window.ECORECIPES_MATRIX = {
       "EcologicalInterfaces.jl",
       "ResilienceCore.jl"
     ],
-    "ecoWeak": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
     "extWeak": [],
     "julia": "1.13",
     "lean": false,
     "pkg": "DynamicalResilience",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "vignettes": 1
   },
   "EcologicalBayesianNetworks.jl": {
@@ -626,6 +649,7 @@ window.ECORECIPES_MATRIX = {
       "LandscapeConnectivity.jl",
       "LandscapeDisturbance.jl",
       "MatrixProjectionModels.jl",
+      "ModelProvenance.jl",
       "PopulationViability.jl",
       "ResilienceCore.jl",
       "SocioEcologicalGames.jl",
@@ -634,8 +658,12 @@ window.ECORECIPES_MATRIX = {
     "ecoWeak": [
       "Aeolis.jl",
       "AshDieback.jl",
+      "AssistedAdaptationDesign.jl",
       "CategoricalEcology.jl",
       "Chytridiomycosis.jl",
+      "EcologicalCausalInference.jl",
+      "EcologicalMetaAnalysis.jl",
+      "EcologicalSensitivity.jl",
       "PowderyMildew.jl",
       "QTLSim.jl"
     ],
@@ -643,8 +671,29 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.1.6",
+    "version": "0.2.0",
     "vignettes": 15
+  },
+  "EcologicalCausalInference.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
+    "ecoWeak": [
+      "AdaptiveManagement.jl",
+      "DecisionAnalysis.jl",
+      "EcologicalMonitoring.jl",
+      "ModelProvenance.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "EcologicalCausalInference",
+    "version": "0.1.0",
+    "vignettes": 3
   },
   "EcologicalCellularAutomata.jl": {
     "catlab": false,
@@ -697,6 +746,26 @@ window.ECORECIPES_MATRIX = {
     "version": "0.1.2",
     "vignettes": 0
   },
+  "EcologicalMetaAnalysis.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl",
+      "ModelProvenance.jl"
+    ],
+    "ecoWeak": [
+      "DecisionAnalysis.jl",
+      "ExpertElicitation.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "EcologicalMetaAnalysis",
+    "version": "0.1.0",
+    "vignettes": 3
+  },
   "EcologicalMonitoring.jl": {
     "catlab": false,
     "catlabWeak": false,
@@ -714,6 +783,26 @@ window.ECORECIPES_MATRIX = {
     "lean": false,
     "pkg": "EcologicalMonitoring",
     "version": "0.1.1",
+    "vignettes": 3
+  },
+  "EcologicalSensitivity.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
+    "ecoWeak": [
+      "DecisionAnalysis.jl",
+      "ExpertElicitation.jl",
+      "ModelProvenance.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "EcologicalSensitivity",
+    "version": "0.1.0",
     "vignettes": 3
   },
   "EcosystemEnergetics.jl": {
@@ -734,7 +823,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcosystemEnergetics",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 3
   },
   "EffectivePopulationSize.jl": {
@@ -775,7 +864,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ExpertElicitation",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 4
   },
   "FiniteKernels.jl": {
@@ -928,11 +1017,13 @@ window.ECORECIPES_MATRIX = {
       "EcologicalDistributionModels.jl",
       "ResilienceCore.jl"
     ],
-    "extWeak": [],
+    "extWeak": [
+      "Rasters"
+    ],
     "julia": "1.13",
     "lean": false,
     "pkg": "LandscapeConnectivity",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "LandscapeDisturbance.jl": {
@@ -948,11 +1039,13 @@ window.ECORECIPES_MATRIX = {
       "LandscapeConnectivity.jl",
       "ResilienceCore.jl"
     ],
-    "extWeak": [],
+    "extWeak": [
+      "Rasters"
+    ],
     "julia": "1.13",
     "lean": false,
     "pkg": "LandscapeDisturbance",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 3
   },
   "MarkovCategories.jl": {
@@ -1019,6 +1112,23 @@ window.ECORECIPES_MATRIX = {
     "pkg": "MatrixProjectionModels",
     "version": "0.2.2",
     "vignettes": 24
+  },
+  "ModelProvenance.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl",
+      "ExpertElicitation.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "ModelProvenance",
+    "version": "0.1.0",
+    "vignettes": 2
   },
   "NetLogo.jl": {
     "catlab": false,
@@ -1186,7 +1296,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "SocioEcologicalGames",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "VitalRateModels.jl": {
@@ -1227,7 +1337,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "WildlifeEpidemiology",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   }
 };

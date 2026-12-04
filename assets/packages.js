@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 60-package Julia suite. Click any package to jump to its card.",
+    caption: "Every biological scale × management stage across the 65-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -119,11 +119,11 @@ window.ECORECIPES = {
         scale: "Individual Species",
         hint: "Physiology, genetics, disease, habitat",
         cells: [
-          ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
-          ["EcologicalDistributionModels.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "VitalRateModels.jl", "EffectivePopulationSize.jl"],
-          ["WildlifeEpidemiology.jl", "PhysiologicallyBasedDemographicModels.jl", "QTLSim.jl", "Chytridiomycosis.jl", "PowderyMildew.jl"],
-          ["PopulationViability.jl", "EffectivePopulationSize.jl", "EcosystemEnergetics.jl"],
-          ["DecisionAnalysis.jl", "AdaptiveManagement.jl"],
+          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
+          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "VitalRateModels.jl", "EffectivePopulationSize.jl"],
+          ["WildlifeEpidemiology.jl", "PhysiologicallyBasedDemographicModels.jl", "AssistedAdaptationDesign.jl", "QTLSim.jl", "Chytridiomycosis.jl", "PowderyMildew.jl"],
+          ["PopulationViability.jl", "EffectivePopulationSize.jl", "EcologicalSensitivity.jl", "EcosystemEnergetics.jl"],
+          ["DecisionAnalysis.jl", "AdaptiveManagement.jl", "AssistedAdaptationDesign.jl"],
           ["BayesianNetworks.jl", "BayesianNetworkLearning.jl", "InfluenceDiagrams.jl"],
         ],
       },
@@ -131,10 +131,10 @@ window.ECORECIPES = {
         scale: "Populations",
         hint: "Demography, PVA, spread, harvest",
         cells: [
-          ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
-          ["VitalRateModels.jl", "EffectivePopulationSize.jl", "PartiallySpecifiedModels.jl", "CellularAutomataInference.jl"],
-          ["MatrixProjectionModels.jl", "IntegralProjectionModels.jl", "FiniteStatePopulationDynamics.jl", "ContinuousStatePopulationDynamics.jl", "IndividualBasedPopulationDynamics.jl", "AshDieback.jl"],
-          ["PopulationViability.jl", "EffectivePopulationSize.jl", "ResilienceCore.jl", "DynamicalResilience.jl"],
+          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
+          ["VitalRateModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "EffectivePopulationSize.jl", "PartiallySpecifiedModels.jl", "CellularAutomataInference.jl"],
+          ["MatrixProjectionModels.jl", "IntegralProjectionModels.jl", "FiniteStatePopulationDynamics.jl", "ContinuousStatePopulationDynamics.jl", "IndividualBasedPopulationDynamics.jl", "AssistedAdaptationDesign.jl", "AshDieback.jl"],
+          ["PopulationViability.jl", "EffectivePopulationSize.jl", "EcologicalSensitivity.jl", "ResilienceCore.jl", "DynamicalResilience.jl"],
           ["AdaptiveManagement.jl", "DecisionAnalysis.jl", "ConservationPlanning.jl"],
           ["CategoricalPopulationDynamics.jl", "CategoricalDecisionAnalysis.jl", "CategoricalInfluenceDiagrams.jl"],
         ],
@@ -143,10 +143,10 @@ window.ECORECIPES = {
         scale: "Communities",
         hint: "Food webs, bipartite/multilayer webs, biodiversity, coexistence",
         cells: [
-          ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
-          ["CommunityMatrices.jl", "EcologicalDistributionModels.jl", "BayesianNetworkLearning.jl"],
+          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
+          ["CommunityMatrices.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "EcologicalDistributionModels.jl", "BayesianNetworkLearning.jl"],
           ["MatrixCommunityModels.jl", "FoodWebDynamics.jl", "BipartiteEcologicalNetworks.jl", "WildlifeEpidemiology.jl", "ArkModelZoo.jl", "NetLogo.jl"],
-          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl"],
+          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "EcologicalSensitivity.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
           ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalBayesianNetworks.jl", "MarkovCategories.jl"],
         ],
@@ -155,8 +155,8 @@ window.ECORECIPES = {
         scale: "Ecosystems",
         hint: "Fluxes, landscapes, disturbance, governance",
         cells: [
-          ["EcologicalMonitoring.jl", "ExpertElicitation.jl"],
-          ["EcologicalDistributionModels.jl", "GAM.jl", "BayesianNetworkLearning.jl"],
+          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
+          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianNetworkLearning.jl"],
           ["EcosystemEnergetics.jl", "LandscapeConnectivity.jl", "LandscapeDisturbance.jl", "CellularAutomataCore.jl", "EcologicalCellularAutomata.jl", "Aeolis.jl"],
           ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
@@ -639,13 +639,58 @@ window.ECORECIPES = {
       tags: "interface vocabulary verbs utility spatial trait foundation glue zero-dep",
     },
     {
+      name: "ModelProvenance.jl",
+      family: "decision",
+      role: "foundation",
+      docs: true,
+      blurb:
+        "Zero-heavy-dependency evidence-grading, eight-class ecological knowledge-gap ledgers, aleatory-vs-epistemic tagging, and fail-closed BibTeX/DOI citation auditing reusable across all ecorecipes packages.",
+      tags: "provenance evidence grade knowledge gap bibtex doi audit ledger foundation voi",
+    },
+    {
+      name: "EcologicalMetaAnalysis.jl",
+      family: "monitoring",
+      role: "method",
+      docs: true,
+      blurb:
+        "Hierarchical ecological meta-analysis (FE/DL/REML/ML/PM/SJ/HKSJ), site-level prediction intervals, multilevel/phylogenetic models with CR2 robust variance, cross-taxon transfer bias, Vevea–Hedges selection models, and Ioannidis PPV validated against R metafor/meta and Python statsmodels.",
+      tags: "meta-analysis metafor lnrr hedges g reml prediction interval phylogenetic transfer bias publication bias egger trimfill selection model ioannidis ppv",
+    },
+    {
+      name: "EcologicalCausalInference.jl",
+      family: "bayes",
+      role: "method",
+      docs: true,
+      blurb:
+        "Unified causal inference assimilating Hernán & Robins (What If Parts I–III), Pearl (Causality: ADMGs, SWIGs, do-calculus, Shpitser–Pearl ID, Balke–Pearl LP bounds, Tian–Pearl attribution, mediation, transportability), and conservation econometrics (MBACI, Callaway–Sant'Anna DiD, Synthetic Control, Rosenbaum/OVB/E-values).",
+      tags: "causal inference what if hernan robins pearl do-calculus swig admg ipw msm g-formula g-estimation snmm aipw tmle baci did synthetic control iv balke pearl tian pearl mediation rosenbaum sensemakr evalue",
+    },
+    {
+      name: "AssistedAdaptationDesign.jl",
+      family: "population",
+      role: "method",
+      docs: true,
+      blurb:
+        "Pure-MIT quantitative-genetics and breeding-programme design: multivariate selection with Bulmer erosion and G×E attenuation, Kempthorne–Nordskog restricted indices, Lynch (1991) epistasis & DMI outbreeding depression, assisted gene flow with Ryman–Laikre refuges, and REML animal-model heritability & phenotyping VOI.",
+      tags: "assisted adaptation quantitative genetics breeding selection bulmer gxe outbreeding depression dmi assisted gene flow ryman laikre animal model reml heritability phenotyping",
+    },
+    {
+      name: "EcologicalSensitivity.jl",
+      family: "monitoring",
+      role: "method",
+      docs: true,
+      blurb:
+        "Global and second-order (V-vs-U) sensitivity analysis — pure-Julia QMC Sobol/Saltelli/Jansen indices, Morris screening, PRCC, Borgonovo delta, and correlated-input Shapley effects — paired directly with DecisionAnalysis EVPPI to detect sensitivity-vs-VOI priority inversions.",
+      tags: "sensitivity sobol saltelli jansen morris prcc borgonovo delta shapley effects correlated inputs mc2d voi priority inversion salib",
+    },
+    {
       name: "EcorecipesRegistry",
       family: "decision",
       role: "foundation",
       docs: false,
       lang: "Registry",
       blurb:
-        "General-compatible Julia package registry indexing all 57 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
+        "General-compatible Julia package registry indexing all 65 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
 
@@ -797,7 +842,12 @@ window.ECORECIPES = {
     { want: "Learn Bayesian network structure & parameters from data (HC, GES, PC, EM, Credal)", use: ["BayesianNetworkLearning.jl", "BayesianNetworks.jl", "BayesianNetworkInference.jl"] },
     { want: "Open Netica, GeNIe, or HUGIN files or analyze causal loop diagrams", use: ["BayesianNetworkFormats.jl", "CausalLoopDiagrams.jl"] },
     { want: "Design spatial reserves and conservation portfolios (Marxan/prioritizr MILP, Zonation)", use: ["ConservationPlanning.jl"] },
-    { want: "Compute Value of Information (EVPI/EVPPI/EVSI), robust rules, or Lean-certified decisions", use: ["DecisionAnalysis.jl", "InfluenceDiagrams.jl"] },
+    { want: "Grade parameter evidence provenance, audit BibTeX/DOIs, and triage ecological knowledge gaps", use: ["ModelProvenance.jl", "DecisionAnalysis.jl"] },
+    { want: "Synthesise ecological studies via random-effects/phylogenetic meta-analysis, site prediction intervals, and transfer bias", use: ["EcologicalMetaAnalysis.jl", "ModelProvenance.jl"] },
+    { want: "Estimate causal impacts (What If g-methods, Pearl do-calculus/ID/bounds, BACI, DiD, Synthetic Control)", use: ["EcologicalCausalInference.jl", "DecisionAnalysis.jl"] },
+    { want: "Design assisted-adaptation breeding, G×E selection, outbreeding/AGF refuges, or animal-model h² trials", use: ["AssistedAdaptationDesign.jl", "EffectivePopulationSize.jl"] },
+    { want: "Run global Sobol/Morris/PRCC/Shapley sensitivity analysis and compare sensitivity against VOI priority", use: ["EcologicalSensitivity.jl", "ExpertElicitation.jl", "DecisionAnalysis.jl"] },
+    { want: "Compute Value of Information (EVPI/EVPPI/EVSI), guardrails, conjunctive assays, or Lean-certified decisions", use: ["DecisionAnalysis.jl", "InfluenceDiagrams.jl"] },
     { want: "Optimize sequential adaptive management, POMDPs, harvest rules, or MSE", use: ["AdaptiveManagement.jl"] },
     { want: "Model socio-ecological games, mean-field equilibria, fishery allocation, Ostrom CPRs, or PES/VCG auctions", use: ["SocioEcologicalGames.jl", "AlgebraicGames.jl"] },
     { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalEcology.jl", "AlgebraicGames.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
