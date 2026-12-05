@@ -617,7 +617,7 @@ window.ECORECIPES = {
       role: "categorical",
       docs: true,
       blurb:
-        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, and Lean 4.30 formal-verification companion across Waves 1–3 via 14 zero-overwrite weakdep extensions, 6 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
+        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, and Lean 4.30 formal-verification companion across Waves 1–7 via 21 zero-overwrite weakdep extensions, 9 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
       tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf coalgebra lean certificate sa-pass",
     },
     {
@@ -662,8 +662,8 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Unified causal inference assimilating Hernán & Robins (What If Parts I–III), Pearl (Causality: ADMGs, SWIGs, do-calculus, Shpitser–Pearl ID, Balke–Pearl LP bounds, Tian–Pearl attribution, mediation, transportability), and conservation econometrics (MBACI, Callaway–Sant'Anna DiD, Synthetic Control, Rosenbaum/OVB/E-values).",
-      tags: "causal inference what if hernan robins pearl do-calculus swig admg ipw msm g-formula g-estimation snmm aipw tmle baci did synthetic control iv balke pearl tian pearl mediation rosenbaum sensemakr evalue",
+        "Unified causal inference assimilating Hernán & Robins (What If Parts I–III), Pearl (Causality: ADMGs, SWIGs, do-calculus, Shpitser–Pearl ID, Balke–Pearl LP bounds, Tian–Pearl attribution, mediation, transportability), and conservation econometrics (MBACI, Callaway–Sant'Anna DiD, Synthetic Control, Rosenbaum/OVB/E-values), backed by Lean 4.30 formal proofs and exact-rational certificates.",
+      tags: "causal inference what if hernan robins pearl do-calculus swig admg ipw msm g-formula g-estimation snmm aipw tmle baci did synthetic control iv balke pearl tian pearl mediation rosenbaum sensemakr evalue lean certificate",
     },
     {
       name: "AssistedAdaptationDesign.jl",
@@ -721,8 +721,8 @@ window.ECORECIPES = {
       role: "zoo",
       docs: true,
       blurb:
-        "15 literature-backed, full-loop ecological case studies across 23 ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, and observable outcomes vs latent resilience side-effects) with 338 verified BibTeX references, ResilienceSideEffectAudit guardrails, Lean 4.30 guardrail-certificate export, IDEA/mc2d 2D Monte Carlo epistemic VOI, and explicit knowledge-gap VOI.",
-      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation",
+        "16 literature-backed, full-loop ecological case studies across 28 core pure-MIT ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, observable outcomes vs latent resilience side-effects, and causal meta-analysis + VOI synthesis) with 364 verified BibTeX references, ResilienceSideEffectAudit guardrails, 16/16 live Lean 4.30 guardrail & VOI certificates, IDEA/mc2d epistemic VOI, and explicit knowledge-gap VOI.",
+      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation causal meta-analysis",
     },
     {
       name: "WildlifeEpidemiology.jl",

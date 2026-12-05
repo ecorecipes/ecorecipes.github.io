@@ -337,18 +337,23 @@ window.ECORECIPES_MATRIX = {
     ],
     "ecoWeak": [
       "AdaptiveManagement.jl",
+      "AssistedAdaptationDesign.jl",
       "BayesianNetworkLearning.jl",
       "BiodiversityMetrics.jl",
       "BipartiteEcologicalNetworks.jl",
       "CategoricalDecisionAnalysis.jl",
       "ConservationPlanning.jl",
+      "EcologicalCausalInference.jl",
       "EcologicalDistributionModels.jl",
+      "EcologicalMetaAnalysis.jl",
       "EcologicalMonitoring.jl",
+      "EcologicalSensitivity.jl",
       "EcosystemEnergetics.jl",
       "EffectivePopulationSize.jl",
       "ExpertElicitation.jl",
       "LandscapeConnectivity.jl",
       "LandscapeDisturbance.jl",
+      "ModelProvenance.jl",
       "PopulationViability.jl",
       "SocioEcologicalGames.jl",
       "WildlifeEpidemiology.jl"
@@ -357,7 +362,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalEcology",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 0
   },
   "CategoricalInfluenceDiagrams.jl": {
@@ -631,6 +636,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "AdaptiveManagement.jl",
+      "AssistedAdaptationDesign.jl",
       "BayesianNetworkLearning.jl",
       "BiodiversityMetrics.jl",
       "BipartiteEcologicalNetworks.jl",
@@ -639,9 +645,12 @@ window.ECORECIPES_MATRIX = {
       "ConservationPlanning.jl",
       "DecisionAnalysis.jl",
       "DynamicalResilience.jl",
+      "EcologicalCausalInference.jl",
       "EcologicalDistributionModels.jl",
       "EcologicalInterfaces.jl",
+      "EcologicalMetaAnalysis.jl",
       "EcologicalMonitoring.jl",
+      "EcologicalSensitivity.jl",
       "EcosystemEnergetics.jl",
       "EffectivePopulationSize.jl",
       "ExpertElicitation.jl",
@@ -658,12 +667,8 @@ window.ECORECIPES_MATRIX = {
     "ecoWeak": [
       "Aeolis.jl",
       "AshDieback.jl",
-      "AssistedAdaptationDesign.jl",
       "CategoricalEcology.jl",
       "Chytridiomycosis.jl",
-      "EcologicalCausalInference.jl",
-      "EcologicalMetaAnalysis.jl",
-      "EcologicalSensitivity.jl",
       "PowderyMildew.jl",
       "QTLSim.jl"
     ],
@@ -671,8 +676,8 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.2.0",
-    "vignettes": 15
+    "version": "0.3.0",
+    "vignettes": 16
   },
   "EcologicalCausalInference.jl": {
     "catlab": false,
@@ -690,9 +695,9 @@ window.ECORECIPES_MATRIX = {
     ],
     "extWeak": [],
     "julia": "1.13",
-    "lean": false,
+    "lean": true,
     "pkg": "EcologicalCausalInference",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "EcologicalCellularAutomata.jl": {
