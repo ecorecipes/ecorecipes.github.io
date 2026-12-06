@@ -312,8 +312,8 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Taxonomic, functional, and phylogenetic biodiversity metrics: Hill numbers, Leinster–Cobbold diversity, Chao/iNEXT rarefaction, Baselga beta partitioning, Villéger FD, Faith PD, ordination (PCA/PCoA/NMDS/RDA/CCA/PERMANOVA), BEF, Chesson MCT, and LPI/IUCN/BII.",
-      tags: "biodiversity hill numbers vegan inext chao baselga functional diversity phylogenetic faith pd ordination rda cca permanova bef chesson coexistence iucn lpi bii",
+        "Taxonomic, functional, and phylogenetic biodiversity metrics: Hill numbers, Leinster–Cobbold diversity, Chao/iNEXT rarefaction, species-contribution & Hill-crossing/Lorenz dominance diagnostics, Lande additive & Jost multiplicative partitioning, Baselga beta, Beals/hypergeometric dark diversity, Villéger FD, Faith PD, ordination (PCA/PCoA/NMDS/RDA/CCA/PERMANOVA), BEF, Chesson MCT, and LPI/IUCN/BII.",
+      tags: "biodiversity hill numbers vegan inext chao baselga dark diversity beals hypergeometric lorenz majorisation additive partitioning functional diversity phylogenetic faith pd ordination rda cca permanova bef chesson coexistence iucn lpi bii",
     },
     {
       name: "EcosystemEnergetics.jl",
@@ -554,8 +554,8 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Structured decision analysis for ecological and epidemiological models: payoff tables, risk/ambiguity/stochastic-dominance/info-gap rules, EVPI/EVPPI/EVSI (GP/GAM/BART/IS/MLMC), certainty-equivalent VOI, adaptive management, and 285 Lean 4 theorems + certificates.",
-      tags: "decision analysis voi evpi evppi evsi cvar credal info-gap pareto utility mlmc psis lean certificate",
+        "Structured decision analysis for ecological and epidemiological models: payoff tables, risk/ambiguity/stochastic-dominance/info-gap rules, ConceptionSet dual epistemic–normative audits, representational-curvature & inter-conception guardrails, EVPI/EVPPI/EVSI (GP/GAM/BART/IS/MLMC), certainty-equivalent VOI, adaptive management, and 430 audited Lean 4.30 theorems + certificates.",
+      tags: "decision analysis voi evpi evppi evsi cvar credal conception set essentially contested info-gap pareto utility mlmc psis lean certificate",
     },
     {
       name: "InfluenceDiagrams.jl",
@@ -572,8 +572,8 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Systematic conservation planning and spatial reserve design: solver-agnostic JuMP MILP (MinSet, MaxCoverage, MinShortfall, Beyer boundary penalties, Polasky probabilistic coverage, multi-zone, dendritic rivers, CVaR portfolios), Simulated Annealing, Zonation, and irreplaceability.",
-      tags: "prioritizr marxan zonation reserve design conservation planning milp jump boundary cvar irreplaceability",
+        "Systematic conservation planning and spatial reserve design: solver-agnostic JuMP MILP (MinSet, MaxCoverage, MinShortfall, Beyer boundary penalties, Polasky probabilistic coverage, multi-zone, dendritic rivers, CVaR portfolios), conception-pluralistic reserve audits, Simulated Annealing, Zonation, and irreplaceability.",
+      tags: "prioritizr marxan zonation reserve design conservation planning milp jump boundary cvar irreplaceability conception audit",
     },
     {
       name: "AdaptiveManagement.jl",
@@ -617,8 +617,8 @@ window.ECORECIPES = {
       role: "categorical",
       docs: true,
       blurb:
-        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, and Lean 4.30 formal-verification companion across Waves 1–7 via 21 zero-overwrite weakdep extensions, 9 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
-      tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf coalgebra lean certificate sa-pass",
+        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, ConceptionPresheaf conceptual-slippage, and Lean 4.30 formal-verification companion across Waves 1–8 via 21 zero-overwrite weakdep extensions, 10 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
+      tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf conception slippage coalgebra lean certificate sa-pass",
     },
     {
       name: "AlgebraicGames.jl",
@@ -644,8 +644,8 @@ window.ECORECIPES = {
       role: "foundation",
       docs: true,
       blurb:
-        "Zero-heavy-dependency evidence-grading, eight-class ecological knowledge-gap ledgers, aleatory-vs-epistemic tagging, and fail-closed BibTeX/DOI citation auditing reusable across all ecorecipes packages.",
-      tags: "provenance evidence grade knowledge gap bibtex doi audit ledger foundation voi",
+        "Zero-heavy-dependency evidence-grading, eight-class ecological knowledge-gap ledgers, Box 4 normative & conceptual commitment ledgers, aleatory-vs-epistemic tagging, and fail-closed BibTeX/DOI citation auditing reusable across all ecorecipes packages.",
+      tags: "provenance evidence grade knowledge gap commitment ledger essentially contested box 4 bibtex doi audit ledger foundation voi",
     },
     {
       name: "EcologicalMetaAnalysis.jl",
@@ -680,8 +680,8 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Global and second-order (V-vs-U) sensitivity analysis — pure-Julia QMC Sobol/Saltelli/Jansen indices, Morris screening, PRCC, Borgonovo delta, and correlated-input Shapley effects — paired directly with DecisionAnalysis EVPPI to detect sensitivity-vs-VOI priority inversions.",
-      tags: "sensitivity sobol saltelli jansen morris prcc borgonovo delta shapley effects correlated inputs mc2d voi priority inversion salib",
+        "Global, second-order (V-vs-U), and three-axis (V, U, C) sensitivity analysis — pure-Julia QMC Sobol/Saltelli/Jansen indices, Morris screening, PRCC, Borgonovo delta, correlated-input Shapley effects, and decision-flip attribution — paired directly with DecisionAnalysis EVPPI and ConceptionSet.",
+      tags: "sensitivity sobol saltelli jansen morris prcc borgonovo delta shapley effects correlated inputs mc2d vuc three-axis decision flip voi priority inversion salib",
     },
     {
       name: "EcorecipesRegistry",
@@ -721,8 +721,8 @@ window.ECORECIPES = {
       role: "zoo",
       docs: true,
       blurb:
-        "16 literature-backed, full-loop ecological case studies across 28 core pure-MIT ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, observable outcomes vs latent resilience side-effects, and causal meta-analysis + VOI synthesis) with 364 verified BibTeX references, ResilienceSideEffectAudit guardrails, 16/16 live Lean 4.30 guardrail & VOI certificates, IDEA/mc2d epistemic VOI, and explicit knowledge-gap VOI.",
-      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation causal meta-analysis",
+        "17 literature-backed, full-loop ecological case studies across 28 core pure-MIT ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, observable outcomes vs latent resilience side-effects, causal meta-analysis + VOI synthesis, and contested biodiversity trolley) with 389 verified BibTeX references, ResilienceSideEffectAudit guardrails, 17/17 live Lean 4.30 guardrail, VOI, conception-robustness & slippage certificates, Box 4 CommitmentLedgers, IDEA/mc2d epistemic VOI, and explicit knowledge-gap VOI.",
+      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation causal meta-analysis contested biodiversity trolley dark diversity",
     },
     {
       name: "WildlifeEpidemiology.jl",

@@ -230,14 +230,15 @@ window.ECORECIPES_MATRIX = {
     "ecoWeak": [
       "DecisionAnalysis.jl",
       "EcologicalDistributionModels.jl",
+      "ModelProvenance.jl",
       "ResilienceCore.jl"
     ],
     "extWeak": [],
     "julia": "1.13",
     "lean": false,
     "pkg": "BiodiversityMetrics",
-    "version": "0.1.0",
-    "vignettes": 3
+    "version": "0.1.1",
+    "vignettes": 4
   },
   "BipartiteEcologicalNetworks.jl": {
     "catlab": false,
@@ -362,7 +363,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalEcology",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "vignettes": 0
   },
   "CategoricalInfluenceDiagrams.jl": {
@@ -522,6 +523,7 @@ window.ECORECIPES_MATRIX = {
       "EcologicalInterfaces.jl"
     ],
     "ecoWeak": [
+      "BiodiversityMetrics.jl",
       "DecisionAnalysis.jl",
       "ResilienceCore.jl"
     ],
@@ -531,7 +533,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ConservationPlanning",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 3
   },
   "ContinuousStatePopulationDynamics.jl": {
@@ -571,7 +573,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "DecisionAnalysis",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "vignettes": 45
   },
   "DominguezGarcia2019.jl": {
@@ -676,8 +678,8 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.3.0",
-    "vignettes": 16
+    "version": "0.4.0",
+    "vignettes": 17
   },
   "EcologicalCausalInference.jl": {
     "catlab": false,
@@ -807,7 +809,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalSensitivity",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "EcosystemEnergetics.jl": {
@@ -1132,7 +1134,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "ModelProvenance",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 2
   },
   "NetLogo.jl": {
