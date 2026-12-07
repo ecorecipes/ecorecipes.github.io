@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 65-package Julia suite. Click any package to jump to its card.",
+    caption: "Every biological scale × management stage across the 66-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -146,7 +146,7 @@ window.ECORECIPES = {
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
           ["CommunityMatrices.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "EcologicalDistributionModels.jl", "BayesianNetworkLearning.jl"],
           ["MatrixCommunityModels.jl", "FoodWebDynamics.jl", "BipartiteEcologicalNetworks.jl", "WildlifeEpidemiology.jl", "ArkModelZoo.jl", "NetLogo.jl"],
-          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "EcologicalSensitivity.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl"],
+          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "EcologicalSensitivity.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
           ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalBayesianNetworks.jl", "MarkovCategories.jl"],
         ],
@@ -158,7 +158,7 @@ window.ECORECIPES = {
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
           ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianNetworkLearning.jl"],
           ["EcosystemEnergetics.jl", "LandscapeConnectivity.jl", "LandscapeDisturbance.jl", "CellularAutomataCore.jl", "EcologicalCellularAutomata.jl", "Aeolis.jl"],
-          ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl"],
+          ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
           ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalEcology.jl", "CategoricalCellularAutomata.jl", "EcologicalInterfaces.jl", "EcologicalCaseStudies.jl"],
         ],
@@ -498,8 +498,17 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Signed and delayed causal loop diagrams: 6-element weak/strict sign poset (verified in Lean 4), feedback loops, open CLD emergent feedback homology, coarsening, and bridges to Bayesian networks and community matrices.",
-      tags: "cld systems thinking feedback polarity sign hyperfield homology lean",
+        "Signed, delayed, and ordinal-ranked (-3..+3) causal loop diagrams: 6-element weak/strict sign poset (verified in Lean 4), order-polytope magnitude sampling, feedback loops, open CLD emergent feedback homology, coarsening, and bridges to Bayesian networks, logical ecological networks, and community matrices.",
+      tags: "cld systems thinking feedback polarity sign hyperfield homology ranked fcm order polytope lean",
+    },
+    {
+      name: "LogicalEcologicalNetworks.jl",
+      family: "bayes",
+      role: "method",
+      docs: true,
+      blurb:
+        "Pure-MIT, Catlab-free Boolean, Thomas multilevel, signed, and ordinal-ranked ecological networks: synchronous/asynchronous/Most-Permissive/Dague fixed-threshold & DSGRN dynamics, 10 continuous ODE realization families (BooleCube, HillCube, NormalizedHillCube, Glass/Filippov, Netflux, RecursiveLogistic, SQUAD, Multilevel, Ranked Sigmoid/FCM, absorbing-zero gLV), Veliz-Cuba & syntax audits, and resilience/VOI bridges.",
+      tags: "boolean network multilevel thomas odefy boolecube hillcube netflux squad glass filippov most permissive mpbn dsgrn fcm causal loop ode realization resilience voi",
     },
     {
       name: "BayesianNetworkFormats.jl",
@@ -617,8 +626,8 @@ window.ECORECIPES = {
       role: "categorical",
       docs: true,
       blurb:
-        "Unified Catlab/ACSets structured cospan, Lawvere enriched-category, polymatroid/presheaf/coalgebra, ConceptionPresheaf conceptual-slippage, and Lean 4.30 formal-verification companion across Waves 1–8 via 21 zero-overwrite weakdep extensions, 10 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
-      tags: "catlab acsets cospan resistor stockflow lawvere tropical polymatroid presheaf conception slippage coalgebra lean certificate sa-pass",
+        "Unified Catlab/ACSets structured cospan (incl. native OpenPetriCospan and MassAction o F_Petri = BooleCube), Lawvere enriched-category, polymatroid/presheaf/coalgebra, ConceptionPresheaf conceptual-slippage, and Lean 4.30 formal-verification companion across Waves 1–9 via 22 zero-overwrite weakdep extensions, 11 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
+      tags: "catlab acsets cospan petri net resistor stockflow lawvere tropical polymatroid presheaf conception slippage boolean boolecube coalgebra lean certificate sa-pass",
     },
     {
       name: "AlgebraicGames.jl",
@@ -690,7 +699,7 @@ window.ECORECIPES = {
       docs: false,
       lang: "Registry",
       blurb:
-        "General-compatible Julia package registry indexing all 65 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
+        "General-compatible Julia package registry indexing all 66 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
 
@@ -721,8 +730,8 @@ window.ECORECIPES = {
       role: "zoo",
       docs: true,
       blurb:
-        "17 literature-backed, full-loop ecological case studies across 28 core pure-MIT ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, observable outcomes vs latent resilience side-effects, causal meta-analysis + VOI synthesis, and contested biodiversity trolley) with 389 verified BibTeX references, ResilienceSideEffectAudit guardrails, 17/17 live Lean 4.30 guardrail, VOI, conception-robustness & slippage certificates, Box 4 CommitmentLedgers, IDEA/mc2d epistemic VOI, and explicit knowledge-gap VOI.",
-      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation causal meta-analysis contested biodiversity trolley dark diversity",
+        "18 literature-backed, full-loop ecological case studies across 30 core pure-MIT ecorecipes packages (wildfire–watershed, SHIELD chytrid, transboundary fisheries, pollinator tipping, ash dieback, bumblebee microbiome vs neonicotinoids, octopus–blue crab, Yellowstone wolves, UK beavers, oak priming, FutureMoss, marram dunes, Arctic charr, portfolio governance, observable outcomes vs latent resilience side-effects, causal meta-analysis + VOI synthesis, contested biodiversity trolley, and logical dryland & marsh resilience) with 415 verified BibTeX references, ResilienceSideEffectAudit guardrails, 18/18 live Lean 4.30 guardrail, VOI, conception-robustness, slippage & boolean-petri certificates, Box 4 CommitmentLedgers, IDEA/mc2d epistemic VOI, and explicit knowledge-gap VOI.",
+      tags: "case studies vignettes zoo wildfire shield fisheries pollinators ash dieback bumblebee microbiome neonicotinoids octopus crab yellowstone wolves uk beavers oak sphagnum marram charr governance aria resilience side effects coerced guardrails shadow cost lean certificate idea mc2d elicitation causal meta-analysis contested biodiversity trolley dark diversity boolean petri dryland marsh",
     },
     {
       name: "WildlifeEpidemiology.jl",
@@ -841,6 +850,7 @@ window.ECORECIPES = {
     { want: "Simulate wildfire spread (Rothermel/MTT), catchment hydrology, or land-use change", use: ["LandscapeDisturbance.jl", "CellularAutomataCore.jl"] },
     { want: "Learn Bayesian network structure & parameters from data (HC, GES, PC, EM, Credal)", use: ["BayesianNetworkLearning.jl", "BayesianNetworks.jl", "BayesianNetworkInference.jl"] },
     { want: "Open Netica, GeNIe, or HUGIN files or analyze causal loop diagrams", use: ["BayesianNetworkFormats.jl", "CausalLoopDiagrams.jl"] },
+    { want: "Convert Boolean, multilevel, or ranked causal loop networks into continuous ecological ODE ensembles and Petri nets", use: ["LogicalEcologicalNetworks.jl", "CausalLoopDiagrams.jl", "CategoricalEcology.jl", "DynamicalResilience.jl"] },
     { want: "Design spatial reserves and conservation portfolios (Marxan/prioritizr MILP, Zonation)", use: ["ConservationPlanning.jl"] },
     { want: "Grade parameter evidence provenance, audit BibTeX/DOIs, and triage ecological knowledge gaps", use: ["ModelProvenance.jl", "DecisionAnalysis.jl"] },
     { want: "Synthesise ecological studies via random-effects/phylogenetic meta-analysis, site prediction intervals, and transfer bias", use: ["EcologicalMetaAnalysis.jl", "ModelProvenance.jl"] },

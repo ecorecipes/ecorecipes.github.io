@@ -354,6 +354,7 @@ window.ECORECIPES_MATRIX = {
       "ExpertElicitation.jl",
       "LandscapeConnectivity.jl",
       "LandscapeDisturbance.jl",
+      "LogicalEcologicalNetworks.jl",
       "ModelProvenance.jl",
       "PopulationViability.jl",
       "SocioEcologicalGames.jl",
@@ -363,7 +364,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalEcology",
-    "version": "0.1.4",
+    "version": "0.1.5",
     "vignettes": 0
   },
   "CategoricalInfluenceDiagrams.jl": {
@@ -429,7 +430,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CausalLoopDiagrams",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "vignettes": 2
   },
   "CellularAutomataCore.jl": {
@@ -642,6 +643,7 @@ window.ECORECIPES_MATRIX = {
       "BayesianNetworkLearning.jl",
       "BiodiversityMetrics.jl",
       "BipartiteEcologicalNetworks.jl",
+      "CausalLoopDiagrams.jl",
       "CellularAutomataCore.jl",
       "CommunityMatrices.jl",
       "ConservationPlanning.jl",
@@ -659,6 +661,7 @@ window.ECORECIPES_MATRIX = {
       "FoodWebDynamics.jl",
       "LandscapeConnectivity.jl",
       "LandscapeDisturbance.jl",
+      "LogicalEcologicalNetworks.jl",
       "MatrixProjectionModels.jl",
       "ModelProvenance.jl",
       "PopulationViability.jl",
@@ -678,8 +681,8 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalCaseStudies",
-    "version": "0.4.0",
-    "vignettes": 17
+    "version": "0.5.0",
+    "vignettes": 18
   },
   "EcologicalCausalInference.jl": {
     "catlab": false,
@@ -1053,6 +1056,29 @@ window.ECORECIPES_MATRIX = {
     "lean": false,
     "pkg": "LandscapeDisturbance",
     "version": "0.1.3",
+    "vignettes": 3
+  },
+  "LogicalEcologicalNetworks.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "EcologicalInterfaces.jl"
+    ],
+    "ecoWeak": [
+      "CausalLoopDiagrams.jl",
+      "DecisionAnalysis.jl",
+      "DynamicalResilience.jl",
+      "EcologicalSensitivity.jl",
+      "ExpertElicitation.jl",
+      "ModelProvenance.jl",
+      "ResilienceCore.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "LogicalEcologicalNetworks",
+    "version": "0.1.0",
     "vignettes": 3
   },
   "MarkovCategories.jl": {
