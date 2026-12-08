@@ -22,7 +22,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "AdaptiveManagement",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "vignettes": 3
   },
   "Aeolis.jl": {
@@ -125,7 +125,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "AssistedAdaptationDesign",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "vignettes": 3
   },
   "BayesianAdditiveRegressionTrees.jl": {
@@ -574,7 +574,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "DecisionAnalysis",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "vignettes": 45
   },
   "DominguezGarcia2019.jl": {
@@ -702,7 +702,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "EcologicalCausalInference",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "EcologicalCellularAutomata.jl": {
@@ -792,7 +792,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalMonitoring",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "EcologicalSensitivity.jl": {
@@ -812,7 +812,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalSensitivity",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "EcosystemEnergetics.jl": {
@@ -1011,7 +1011,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "IntegralProjectionModels",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "vignettes": 27
   },
   "LandscapeConnectivity.jl": {
@@ -1143,7 +1143,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "MatrixProjectionModels",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "vignettes": 24
   },
   "ModelProvenance.jl": {
@@ -1240,7 +1240,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "PopulationViability",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "vignettes": 3
   },
   "PowderyMildew.jl": {
@@ -1272,7 +1272,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "StructuredPopulationCore",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "vignettes": 1
   },
   "QTLSim.jl": {
