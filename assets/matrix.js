@@ -346,6 +346,7 @@ window.ECORECIPES_MATRIX = {
       "ConservationPlanning.jl",
       "EcologicalCausalInference.jl",
       "EcologicalDistributionModels.jl",
+      "EcologicalKnowledgeGraphs.jl",
       "EcologicalMetaAnalysis.jl",
       "EcologicalMonitoring.jl",
       "EcologicalSensitivity.jl",
@@ -364,7 +365,7 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": true,
     "pkg": "CategoricalEcology",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "vignettes": 0
   },
   "CategoricalInfluenceDiagrams.jl": {
@@ -552,6 +553,19 @@ window.ECORECIPES_MATRIX = {
     "pkg": "ContinuousStatePopulationDynamics",
     "version": "0.2.0",
     "vignettes": 3
+  },
+  "Datalog.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [],
+    "ecoWeak": [],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "Datalog",
+    "version": "0.1.0",
+    "vignettes": 0
   },
   "DecisionAnalysis.jl": {
     "catlab": false,
@@ -755,6 +769,29 @@ window.ECORECIPES_MATRIX = {
     "pkg": "EcologicalInterfaces",
     "version": "0.1.2",
     "vignettes": 0
+  },
+  "EcologicalKnowledgeGraphs.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "Datalog.jl",
+      "EcologicalInterfaces.jl",
+      "ModelProvenance.jl",
+      "ProbLog.jl"
+    ],
+    "ecoWeak": [
+      "BayesianNetworks.jl",
+      "CausalLoopDiagrams.jl",
+      "DecisionAnalysis.jl",
+      "LogicalEcologicalNetworks.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "EcologicalKnowledgeGraphs",
+    "version": "0.1.0",
+    "vignettes": 3
   },
   "EcologicalMetaAnalysis.jl": {
     "catlab": false,
@@ -1259,6 +1296,21 @@ window.ECORECIPES_MATRIX = {
     "pkg": "PowderyMildew",
     "version": "0.1.0",
     "vignettes": 3
+  },
+  "ProbLog.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [],
+    "ecoWeak": [
+      "DecisionAnalysis.jl"
+    ],
+    "extWeak": [],
+    "julia": "1.13",
+    "lean": false,
+    "pkg": "ProbLog",
+    "version": "0.1.0",
+    "vignettes": 0
   },
   "ProjectionModels.jl": {
     "catlab": false,

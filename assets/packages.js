@@ -71,10 +71,10 @@ window.ECORECIPES = {
     },
     {
       id: "bayes",
-      title: "Bayesian networks & causal models",
-      short: "Bayesian networks",
+      title: "Bayesian networks, logic & knowledge graphs",
+      short: "Bayes, logic & KGs",
       blurb:
-        "Graphical models for causal reasoning under uncertainty: structure and parameter learning (HC, GES, PC-stable, EM, CLG/Copula, Credal BNs), exact and approximate inference, causal loop diagrams, and Netica/GeNIe/HUGIN I/O.",
+        "Graphical, logical, and relational models for causal reasoning under uncertainty: Bayesian network learning and inference, causal loop diagrams, logical ecological networks, stratified Datalog, exact ROBDD ProbLog, typed ecological knowledge graphs, and Netica/GeNIe/HUGIN I/O.",
       seeAlso: ["InfluenceDiagrams.jl", "ExpertElicitation.jl"],
     },
     {
@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 66-package Julia suite. Click any package to jump to its card.",
+    caption: "Every biological scale × management stage across the 69-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -124,7 +124,7 @@ window.ECORECIPES = {
           ["WildlifeEpidemiology.jl", "PhysiologicallyBasedDemographicModels.jl", "AssistedAdaptationDesign.jl", "QTLSim.jl", "Chytridiomycosis.jl", "PowderyMildew.jl"],
           ["PopulationViability.jl", "EffectivePopulationSize.jl", "EcologicalSensitivity.jl", "EcosystemEnergetics.jl"],
           ["DecisionAnalysis.jl", "AdaptiveManagement.jl", "AssistedAdaptationDesign.jl"],
-          ["BayesianNetworks.jl", "BayesianNetworkLearning.jl", "InfluenceDiagrams.jl"],
+          ["BayesianNetworks.jl", "BayesianNetworkLearning.jl", "InfluenceDiagrams.jl", "ProbLog.jl"],
         ],
       },
       {
@@ -143,10 +143,10 @@ window.ECORECIPES = {
         scale: "Communities",
         hint: "Food webs, bipartite/multilayer webs, biodiversity, coexistence",
         cells: [
-          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
-          ["CommunityMatrices.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "EcologicalDistributionModels.jl", "BayesianNetworkLearning.jl"],
+          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl", "EcologicalKnowledgeGraphs.jl"],
+          ["CommunityMatrices.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "EcologicalDistributionModels.jl", "BayesianNetworkLearning.jl", "Datalog.jl"],
           ["MatrixCommunityModels.jl", "FoodWebDynamics.jl", "BipartiteEcologicalNetworks.jl", "WildlifeEpidemiology.jl", "ArkModelZoo.jl", "NetLogo.jl"],
-          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "EcologicalSensitivity.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl"],
+          ["BiodiversityMetrics.jl", "BipartiteEcologicalNetworks.jl", "EcologicalSensitivity.jl", "ResilienceCore.jl", "DominguezGarcia2019.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl", "ProbLog.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
           ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalBayesianNetworks.jl", "MarkovCategories.jl"],
         ],
@@ -155,10 +155,10 @@ window.ECORECIPES = {
         scale: "Ecosystems",
         hint: "Fluxes, landscapes, disturbance, governance",
         cells: [
-          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
-          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianNetworkLearning.jl"],
+          ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl", "EcologicalKnowledgeGraphs.jl"],
+          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianNetworkLearning.jl", "Datalog.jl"],
           ["EcosystemEnergetics.jl", "LandscapeConnectivity.jl", "LandscapeDisturbance.jl", "CellularAutomataCore.jl", "EcologicalCellularAutomata.jl", "Aeolis.jl"],
-          ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl"],
+          ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl", "ProbLog.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
           ["SocioEcologicalGames.jl", "AlgebraicGames.jl", "CategoricalEcology.jl", "CategoricalCellularAutomata.jl", "EcologicalInterfaces.jl", "EcologicalCaseStudies.jl"],
         ],
@@ -511,6 +511,33 @@ window.ECORECIPES = {
       tags: "boolean network multilevel thomas odefy boolecube hillcube netflux squad glass filippov most permissive mpbn dsgrn fcm causal loop ode realization resilience voi",
     },
     {
+      name: "Datalog.jl",
+      family: "bayes",
+      role: "method",
+      docs: true,
+      blurb:
+        "Pure-Julia, zero-dependency k-ary stratified semi-naive Datalog engine with range-restriction checks, arithmetic and comparison constraints, integrity constraints, and derivation proof-tree provenance.",
+      tags: "datalog logic programming semi-naive stratified negation deduction rules constraints provenance proof tree relational query",
+    },
+    {
+      name: "ProbLog.jl",
+      family: "bayes",
+      role: "method",
+      docs: true,
+      blurb:
+        "Pure-Julia exact ROBDD weighted model counting probabilistic logic programming engine supporting stratified negation, mutually exclusive annotated disjunctions, evidence conditioning, causal do-interventions, and DecisionAnalysis VOI bridges.",
+      tags: "problog probabilistic logic programming robdd wmc weighted model counting annotated disjunctions causal do intervention evidence cascades",
+    },
+    {
+      name: "EcologicalKnowledgeGraphs.jl",
+      family: "bayes",
+      role: "method",
+      docs: true,
+      blurb:
+        "Typed ecological knowledge graphs with schema & SHACL-style data-contract validation, tabular survey ingestion, multi-hop path queries, first-class Datalog reasoning and exact ProbLog cascades, Stafford bbnet triangulation, W3C Turtle/N-Triples/JSON-LD/PROV-O/DOT export, and 4 zero-overwrite bridges.",
+      tags: "knowledge graph rdf turtle ntriples json-ld prov-o shacl validation tabular ingestion datalog problog bbnet food web ash dieback mpa rocky shore",
+    },
+    {
       name: "BayesianNetworkFormats.jl",
       family: "bayes",
       role: "data",
@@ -626,8 +653,8 @@ window.ECORECIPES = {
       role: "categorical",
       docs: true,
       blurb:
-        "Unified Catlab/ACSets structured cospan (incl. native OpenPetriCospan and MassAction o F_Petri = BooleCube), Lawvere enriched-category, polymatroid/presheaf/coalgebra, ConceptionPresheaf conceptual-slippage, and Lean 4.30 formal-verification companion across Waves 1–9 via 22 zero-overwrite weakdep extensions, 11 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
-      tags: "catlab acsets cospan petri net resistor stockflow lawvere tropical polymatroid presheaf conception slippage boolean boolecube coalgebra lean certificate sa-pass",
+        "Unified Catlab/ACSets structured cospan (incl. native OpenPetriCospan, OpenKnowledgeGraphCospan, and MassAction o F_Petri = BooleCube), Lawvere enriched-category, polymatroid/presheaf/coalgebra, ConceptionPresheaf conceptual-slippage, and Lean 4.30 formal-verification companion across Waves 1–11 via 23 zero-overwrite weakdep extensions, 11 machine-checked certificate schemas, and 100% ShadowBench SA-PASS semantic-alignment shadows.",
+      tags: "catlab acsets cospan petri net knowledge graph bbnet resistor stockflow lawvere tropical polymatroid presheaf conception slippage boolean boolecube coalgebra lean certificate sa-pass",
     },
     {
       name: "AlgebraicGames.jl",
@@ -644,7 +671,7 @@ window.ECORECIPES = {
       role: "foundation",
       docs: true,
       blurb:
-        "Zero-dependency shared interface vocabulary uniting the 57-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
+        "Zero-dependency shared interface vocabulary uniting the 69-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
       tags: "interface vocabulary verbs utility spatial trait foundation glue zero-dep",
     },
     {
@@ -699,7 +726,7 @@ window.ECORECIPES = {
       docs: false,
       lang: "Registry",
       blurb:
-        "General-compatible Julia package registry indexing all 66 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
+        "General-compatible Julia package registry indexing all 69 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
 
@@ -851,6 +878,7 @@ window.ECORECIPES = {
     { want: "Learn Bayesian network structure & parameters from data (HC, GES, PC, EM, Credal)", use: ["BayesianNetworkLearning.jl", "BayesianNetworks.jl", "BayesianNetworkInference.jl"] },
     { want: "Open Netica, GeNIe, or HUGIN files or analyze causal loop diagrams", use: ["BayesianNetworkFormats.jl", "CausalLoopDiagrams.jl"] },
     { want: "Convert Boolean, multilevel, or ranked causal loop networks into continuous ecological ODE ensembles and Petri nets", use: ["LogicalEcologicalNetworks.jl", "CausalLoopDiagrams.jl", "CategoricalEcology.jl", "DynamicalResilience.jl"] },
+    { want: "Build validated ecological knowledge graphs, run stratified Datalog or exact ProbLog cascades, triangulate bbnet models, and export PROV-O/Turtle", use: ["EcologicalKnowledgeGraphs.jl", "Datalog.jl", "ProbLog.jl", "CategoricalEcology.jl"] },
     { want: "Design spatial reserves and conservation portfolios (Marxan/prioritizr MILP, Zonation)", use: ["ConservationPlanning.jl"] },
     { want: "Grade parameter evidence provenance, audit BibTeX/DOIs, and triage ecological knowledge gaps", use: ["ModelProvenance.jl", "DecisionAnalysis.jl"] },
     { want: "Synthesise ecological studies via random-effects/phylogenetic meta-analysis, site prediction intervals, and transfer bias", use: ["EcologicalMetaAnalysis.jl", "ModelProvenance.jl"] },
