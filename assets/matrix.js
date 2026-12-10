@@ -790,8 +790,8 @@ window.ECORECIPES_MATRIX = {
     "julia": "1.13",
     "lean": false,
     "pkg": "EcologicalKnowledgeGraphs",
-    "version": "0.1.1",
-    "vignettes": 5
+    "version": "0.1.2",
+    "vignettes": 10
   },
   "EcologicalMetaAnalysis.jl": {
     "catlab": false,
