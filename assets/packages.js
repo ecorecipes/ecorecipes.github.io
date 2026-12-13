@@ -259,8 +259,7 @@ window.ECORECIPES = {
       tags: "catlab acset functor compose stratify coarsen pullback projection net",
     },
     {
-      name: "ProjectionModels.jl",
-      pkg: "StructuredPopulationCore.jl",
+      name: "StructuredPopulationCore.jl",
       family: "population",
       role: "foundation",
       docs: true,

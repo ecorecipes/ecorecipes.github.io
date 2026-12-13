@@ -314,7 +314,7 @@ window.ECORECIPES_MATRIX = {
       "FiniteKernels.jl",
       "InfluenceDiagrams.jl",
       "MarkovCategories.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [
@@ -395,7 +395,7 @@ window.ECORECIPES_MATRIX = {
     "catlabWeak": false,
     "ci": "CI.yml",
     "ecoDeps": [
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [
@@ -481,7 +481,7 @@ window.ECORECIPES_MATRIX = {
       "DynamicalResilience.jl",
       "EcologicalMonitoring.jl",
       "IntegralProjectionModels.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl",
       "WildlifeEpidemiology.jl"
     ],
@@ -504,7 +504,7 @@ window.ECORECIPES_MATRIX = {
     "catlabWeak": false,
     "ci": "CI.yml",
     "ecoDeps": [
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [
@@ -543,7 +543,7 @@ window.ECORECIPES_MATRIX = {
     "catlabWeak": false,
     "ci": "CI.yml",
     "ecoDeps": [
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [],
@@ -919,7 +919,7 @@ window.ECORECIPES_MATRIX = {
     "catlabWeak": false,
     "ci": "CI.yml",
     "ecoDeps": [
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [],
@@ -935,7 +935,7 @@ window.ECORECIPES_MATRIX = {
     "catlabWeak": false,
     "ci": "CI.yml",
     "ecoDeps": [
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [],
@@ -952,7 +952,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [
@@ -1021,7 +1021,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl"
+      "StructuredPopulationCore.jl"
     ],
     "ecoWeak": [],
     "extWeak": [],
@@ -1058,7 +1058,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [],
@@ -1194,7 +1194,7 @@ window.ECORECIPES_MATRIX = {
       "CategoricalPopulationDynamics.jl",
       "IntegralProjectionModels.jl",
       "MatrixProjectionModels.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [
@@ -1215,7 +1215,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [],
@@ -1269,7 +1269,7 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "DynamicalResilience.jl",
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [
@@ -1294,7 +1294,7 @@ window.ECORECIPES_MATRIX = {
     "ecoDeps": [
       "DynamicalResilience.jl",
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl",
+      "StructuredPopulationCore.jl",
       "ResilienceCore.jl"
     ],
     "ecoWeak": [],
@@ -1361,7 +1361,7 @@ window.ECORECIPES_MATRIX = {
     "version": "0.1.0",
     "vignettes": 0
   },
-  "ProjectionModels.jl": {
+  "StructuredPopulationCore.jl": {
     "catlab": false,
     "catlabWeak": false,
     "ci": "CI.yml",
@@ -1401,7 +1401,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl"
+      "StructuredPopulationCore.jl"
     ],
     "ecoWeak": [],
     "extWeak": [
@@ -1439,7 +1439,7 @@ window.ECORECIPES_MATRIX = {
     "ci": "CI.yml",
     "ecoDeps": [
       "EcologicalInterfaces.jl",
-      "ProjectionModels.jl"
+      "StructuredPopulationCore.jl"
     ],
     "ecoWeak": [
       "GAM.jl"
