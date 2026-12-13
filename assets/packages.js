@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 72-package Julia suite. Click any package to jump to its card.",
+    caption: "Method and application packages mapped across four biological scales and six management stages in the 72-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -320,7 +320,7 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Ecopath-with-Ecosim mass-balance trophic solver, Ecological Network Analysis (Finn Cycling Index, Ascendency, Lindeman spine, MTI), conservative NPZD & Loladze C:N:P stoichiometry, Standard DEB, GUTS TKTD ecotoxicology, and natural-capital declining discounting.",
+        "Ecopath-with-Ecosim mass-balance trophic solver, Ecological Network Analysis (Finn Cycling Index, Ascendency, Lindeman spine, MTI), conservative NPZD & Loladze–Kuang–Elser C:P stoichiometry, Standard DEB, GUTS TKTD ecotoxicology, and natural-capital declining discounting.",
       tags: "ecopath ecosim ewe ena ulanowicz ascendency finn cycling npzd stoichiometry deb bioenergetics guts tktd ecotoxicology natural capital weitzman discounting",
     },
     {
@@ -376,7 +376,7 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Spatial ecosystem disturbance regimes: Rothermel surface wildfire physics (53 Anderson & Scott–Burgan fuels), Finney MTT fire arrival & fuel-break optimization, Barnes Priority-Flood, D8/D∞ catchment hydrology, TWI, Strahler streams, SCS-CN/Green–Ampt runoff, and Markov/CLUE-S LUCC.",
+        "Spatial ecosystem disturbance regimes: Rothermel surface wildfire physics (13 Anderson fuel models), Finney MTT fire arrival & fuel-break optimization, Barnes Priority-Flood, D8/D∞ catchment hydrology, TWI, Strahler streams, SCS-CN/Green–Ampt runoff, and Markov/CLUE-S LUCC.",
       tags: "wildfire rothermel fire spread mtt fuel break hydrology dem d8 dinf priority flood watershed twi strahler scs-cn green-ampt lucc clue-s land use disturbance",
     },
     {
@@ -403,7 +403,7 @@ window.ECORECIPES = {
       role: "zoo",
       docs: true,
       blurb:
-        "A zoo of 35 published ecological cellular automata — plant diseases, agricultural and forest pests, coastal dunes, and invasive crab–octopus reefs — runnable on any compatible backend.",
+        "A zoo of 30 published ecological cellular automata (with 35 vignettes) — plant diseases, agricultural and forest pests, coastal dunes, and invasive crab–octopus reefs — runnable on any compatible backend.",
       tags: "examples spatial spread disease pest dune landscape octopus crab reef zoo",
     },
     {
@@ -542,7 +542,7 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Pure-Julia, zero-dependency k-ary stratified semi-naive Datalog engine with range-restriction checks, arithmetic and comparison constraints, integrity constraints, and derivation proof-tree provenance.",
+        "Pure-Julia, zero-dependency k-ary stratified semi-naive Datalog engine with range-restriction checks, comparison constraints, and derivation proof-tree provenance.",
       tags: "datalog logic programming semi-naive stratified negation deduction rules constraints provenance proof tree relational query",
     },
     {
@@ -697,7 +697,7 @@ window.ECORECIPES = {
       role: "foundation",
       docs: true,
       blurb:
-        "Zero-dependency shared interface vocabulary uniting the 69-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
+        "Shared interface vocabulary uniting the 72-package ecosystem: model-to-decision adapter verbs (with_parameters, apply_action, simulate, outcome), unified utility hierarchy, intervention levers, and spatial domain traits.",
       tags: "interface vocabulary verbs utility spatial trait foundation glue zero-dep",
     },
     {
@@ -752,7 +752,7 @@ window.ECORECIPES = {
       docs: false,
       lang: "Registry",
       blurb:
-        "General-compatible Julia package registry indexing all 69 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
+        "General-compatible Julia package registry indexing all 72 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
 
@@ -772,7 +772,7 @@ window.ECORECIPES = {
       role: "zoo",
       docs: true,
       blurb:
-        "Classic NetLogo models rewritten on the Ark.jl entity-component-system: Segregation, Wolf–Sheep Predation, Ants, Daisyworld, Virus, and Ethnocentrism.",
+        "Over 150 classic NetLogo library models rewritten on the Ark.jl entity-component-system (including Segregation, Wolf–Sheep Predation, Ants, Daisyworld, Virus, and Ethnocentrism).",
       tags: "ark ecs schelling wolf sheep daisyworld examples abm zoo",
     },
 
@@ -792,7 +792,7 @@ window.ECORECIPES = {
       role: "method",
       docs: true,
       blurb:
-        "Mechanistic wildlife and plant epidemiology: thermal performance curves (Brière, Lactin, Sharpe–Schoolfield), NGM/type-T/seasonal Floquet R₀, multi-host environmental-pool, Anderson–May macroparasites, Ross–Macdonald vector-borne, CWD prions, coinfection, and network SSA.",
+        "Mechanistic wildlife and plant epidemiology: thermal performance curves (Brière, quadratic, Gaussian, Sharpe–Schoolfield), NGM/type-T/seasonal Floquet R₀, multi-host environmental-pool, Anderson–May macroparasites, Ross–Macdonald vector-borne, CWD prions, coinfection, and network SSA.",
       tags: "epidemiology wildlife disease thermal tpc briere ngm r0 floquet macroparasite vector malaria cwd prion coinfection ssa network",
     },
     {
@@ -883,24 +883,28 @@ window.ECORECIPES = {
     },
   ],
 
-  /* Public repositories deliberately left out of the guide (manuscripts & upstream INLA mirrors). */
-  HIDDEN: ["stressmodel-paper", "fmesher", "inlabru", "r-inla"],
+  /* Public repositories deliberately left out of the guide (org config, manuscripts & upstream INLA mirrors). */
+  HIDDEN: [".github", "stressmodel-paper", "fmesher", "inlabru", "r-inla"],
 
   /* "I want to..." entry points covering the full species-to-ecosystem management loop. */
   TASKS: [
     { want: "Estimate occupancy, abundance, survival, or eDNA detection from surveys", use: ["EcologicalMonitoring.jl"] },
     { want: "Elicit expert priors, CPTs, or stakeholder MCDA weights (Cooke, IDEA, SHELF, AHP)", use: ["ExpertElicitation.jl"] },
     { want: "Map species distributions (IPPP/MaxEnt, iSDM, JSDM) and spatial CV", use: ["EcologicalDistributionModels.jl", "GAM.jl"] },
-    { want: "Fit latent Gaussian / spatial SPDE models (INLA/inlabru), smooth regressions, Bayesian trees, or unknown ODE functional responses", use: ["IntegratedNestedLaplaceApproximation.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "PartiallySpecifiedModels.jl"] },
-    { want: "Project a stage-, age-, or size-structured population (MPM, IPM, PSPM, IBM)", use: ["MatrixProjectionModels.jl", "IntegralProjectionModels.jl", "FiniteStatePopulationDynamics.jl", "IndividualBasedPopulationDynamics.jl"] },
+    { want: "Fit latent Gaussian / spatial SPDE models (INLA/inlabru), smooth regressions, Bayesian trees, or unknown ODE functional responses", use: ["IntegratedNestedLaplaceApproximation.jl", "INLACompatGPL.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "PartiallySpecifiedModels.jl"] },
+    { want: "Fit vital-rate regressions (survival, growth, fecundity, recruitment) from longitudinal field data", use: ["VitalRateModels.jl"] },
+    { want: "Project a stage-, age-, or size-structured population (MPM, IPM, PSPM, continuous-time, IBM)", use: ["StructuredPopulationCore.jl", "MatrixProjectionModels.jl", "IntegralProjectionModels.jl", "ContinuousStatePopulationDynamics.jl", "FiniteStatePopulationDynamics.jl", "IndividualBasedPopulationDynamics.jl"] },
+    { want: "Model weather-driven crop–pest–natural-enemy systems with physiologically based demography (PBDMs)", use: ["PhysiologicallyBasedDemographicModels.jl"] },
     { want: "Run Population Viability Analysis, IUCN Criterion E, or genetic rescue", use: ["PopulationViability.jl", "QTLSim.jl"] },
-    { want: "Model wildlife or plant epidemics (thermal R₀, macroparasites, vectors, prions)", use: ["WildlifeEpidemiology.jl", "Chytridiomycosis.jl"] },
+    { want: "Model wildlife or plant epidemics (thermal R₀, macroparasites, vectors, prions, fungal pathogens)", use: ["WildlifeEpidemiology.jl", "Chytridiomycosis.jl", "AshDieback.jl", "PowderyMildew.jl"] },
+    { want: "Analyse bipartite pollination/seed-dispersal/host–parasite or multilayer ecological networks", use: ["BipartiteEcologicalNetworks.jl", "DominguezGarcia2019.jl"] },
     { want: "Estimate community interactions (MARSS, EDM/CCM) and structural feasibility", use: ["CommunityMatrices.jl", "FoodWebDynamics.jl", "MatrixCommunityModels.jl"] },
     { want: "Measure taxonomic, functional, or phylogenetic biodiversity and coexistence", use: ["BiodiversityMetrics.jl"] },
-    { want: "Model Ecopath/Ecosim food webs, C:N:P stoichiometry, DEB, GUTS, or natural capital", use: ["EcosystemEnergetics.jl"] },
+    { want: "Model Ecopath/Ecosim food webs, C:P stoichiometry, DEB, GUTS, or natural capital", use: ["EcosystemEnergetics.jl"] },
     { want: "Quantify resilience, quasipotentials, R-/N-tipping, and early-warning signals", use: ["ResilienceCore.jl", "DynamicalResilience.jl"] },
     { want: "Analyze landscape connectivity, circuit resistance, dendritic rivers, or movement", use: ["LandscapeConnectivity.jl"] },
-    { want: "Simulate wildfire spread (Rothermel/MTT), catchment hydrology, or land-use change", use: ["LandscapeDisturbance.jl", "CellularAutomataCore.jl"] },
+    { want: "Simulate wildfire spread (Rothermel/MTT), catchment hydrology, aeolian dunes, or land-use change", use: ["LandscapeDisturbance.jl", "Aeolis.jl", "CellularAutomataCore.jl"] },
+    { want: "Fit a spatial cellular-automaton model to survey maps via likelihood or Bayesian inference", use: ["CellularAutomataInference.jl", "CellularAutomataCore.jl"] },
     { want: "Learn Bayesian network structure & parameters from data (HC, GES, PC, EM, Credal)", use: ["BayesianNetworkLearning.jl", "BayesianNetworks.jl", "BayesianNetworkInference.jl"] },
     { want: "Open Netica, GeNIe, or HUGIN files or analyze causal loop diagrams", use: ["BayesianNetworkFormats.jl", "CausalLoopDiagrams.jl"] },
     { want: "Convert Boolean, multilevel, or ranked causal loop networks into continuous ecological ODE ensembles and Petri nets", use: ["LogicalEcologicalNetworks.jl", "CausalLoopDiagrams.jl", "CategoricalEcology.jl", "DynamicalResilience.jl"] },
@@ -914,7 +918,7 @@ window.ECORECIPES = {
     { want: "Compute Value of Information (EVPI/EVPPI/EVSI), guardrails, conjunctive assays, or Lean-certified decisions", use: ["DecisionAnalysis.jl", "InfluenceDiagrams.jl"] },
     { want: "Optimize sequential adaptive management, POMDPs, harvest rules, or MSE", use: ["AdaptiveManagement.jl"] },
     { want: "Model socio-ecological games, mean-field equilibria, fishery allocation, Ostrom CPRs, or PES/VCG auctions", use: ["SocioEcologicalGames.jl", "AlgebraicGames.jl"] },
-    { want: "Compose models categorically via Catlab/GATlab cospans, optics, or pullbacks", use: ["CategoricalEcology.jl", "AlgebraicGames.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
+    { want: "Compose models categorically via Catlab/GATlab cospans, Markov kernels, optics, or pullbacks", use: ["EcologicalInterfaces.jl", "FiniteKernels.jl", "MarkovCategories.jl", "CategoricalEcology.jl", "AlgebraicGames.jl", "CategoricalDecisionAnalysis.jl", "CategoricalPopulationDynamics.jl", "CategoricalBayesianNetworks.jl", "CategoricalInfluenceDiagrams.jl", "CategoricalCellularAutomata.jl"] },
     { want: "Run NetLogo models headlessly or start from a published model zoo or full-loop case study", use: ["EcologicalCaseStudies.jl", "NetLogo.jl", "ArkModelZoo.jl", "EcologicalBayesianNetworks.jl", "EcologicalCellularAutomata.jl"] },
   ],
 };
