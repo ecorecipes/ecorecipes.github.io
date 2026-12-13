@@ -72,12 +72,32 @@ def count_vignettes(repo_dir):
 
 
 def main():
-    workspace = sys.argv[1] if len(sys.argv) > 1 else os.path.abspath(
+    args = sys.argv[1:]
+    merge = False
+    only_repos = None
+    positional = []
+    for a in args:
+        if a == "--merge":
+            merge = True
+        elif a.startswith("--only="):
+            only_repos = {x.strip() for x in a[7:].split(",") if x.strip()}
+        else:
+            positional.append(a)
+
+    workspace = positional[0] if positional else os.path.abspath(
         os.path.join(os.path.dirname(__file__), "..", "..")
     )
     out_path = os.path.abspath(
         os.path.join(os.path.dirname(__file__), "..", "assets", "matrix.js")
     )
+
+    existing_matrix = {}
+    if merge and os.path.isfile(out_path):
+        raw_js = open(out_path, encoding="utf-8").read()
+        start = raw_js.find("{")
+        end = raw_js.rfind("}")
+        if start != -1 and end != -1:
+            existing_matrix = json.loads(raw_js[start : end + 1])
 
     raw_pkgs = {}
     for pt in sorted(glob.glob(os.path.join(workspace, "*.jl", "Project.toml"))):
@@ -85,6 +105,8 @@ def main():
         repo = os.path.basename(repo_dir)
         # Skip private / non-ecorecipes repos if present locally
         if repo in ("AcceleratedAdaptation.jl",):
+            continue
+        if only_repos is not None and repo not in only_repos:
             continue
         info = parse_project_toml(pt)
         if not info["name"]:
@@ -94,9 +116,11 @@ def main():
         raw_pkgs[repo] = info
 
     # Map Julia package name -> repo name for internal ecorecipes resolution
-    pkg_to_repo = {info["name"]: repo for repo, info in raw_pkgs.items()}
+    pkg_to_repo = {v["pkg"]: k for k, v in existing_matrix.items() if "pkg" in v}
+    for repo, info in raw_pkgs.items():
+        pkg_to_repo[info["name"]] = repo
 
-    matrix = {}
+    matrix = dict(existing_matrix) if merge else {}
     for repo, info in sorted(raw_pkgs.items()):
         repo_dir = info["repo_dir"]
         eco_deps = sorted(

@@ -987,6 +987,34 @@ window.ECORECIPES_MATRIX = {
     "version": "0.3.0",
     "vignettes": 32
   },
+  "INLACompatGPL.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [
+      "INLACompatGPL_jll.jl"
+    ],
+    "ecoWeak": [],
+    "extWeak": [],
+    "julia": "1.11",
+    "lean": false,
+    "pkg": "INLACompatGPL",
+    "version": "0.1.0",
+    "vignettes": 0
+  },
+  "INLACompatGPL_jll.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": null,
+    "ecoDeps": [],
+    "ecoWeak": [],
+    "extWeak": [],
+    "julia": "1.10",
+    "lean": false,
+    "pkg": "INLACompatGPL_jll",
+    "version": "0.1.0",
+    "vignettes": 0
+  },
   "IndividualBasedPopulationDynamics.jl": {
     "catlab": false,
     "catlabWeak": false,
@@ -1050,6 +1078,27 @@ window.ECORECIPES_MATRIX = {
     "pkg": "IntegralProjectionModels",
     "version": "0.2.2",
     "vignettes": 27
+  },
+  "IntegratedNestedLaplaceApproximation.jl": {
+    "catlab": false,
+    "catlabWeak": false,
+    "ci": "CI.yml",
+    "ecoDeps": [],
+    "ecoWeak": [
+      "INLACompatGPL.jl"
+    ],
+    "extWeak": [
+      "CategoricalArrays",
+      "Makie",
+      "Proj",
+      "Rasters",
+      "RecipesBase"
+    ],
+    "julia": "1.12",
+    "lean": false,
+    "pkg": "IntegratedNestedLaplaceApproximation",
+    "version": "0.2.0",
+    "vignettes": 165
   },
   "LandscapeConnectivity.jl": {
     "catlab": false,

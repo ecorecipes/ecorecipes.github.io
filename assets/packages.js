@@ -66,7 +66,7 @@ window.ECORECIPES = {
       title: "Monitoring, statistics & expert elicitation",
       short: "Monitoring & stats",
       blurb:
-        "Imperfect-detection field surveys (occupancy, CMR/SCR, distance sampling, eDNA, IPMs), structured expert judgement (Cooke, IDEA, SHELF), and flexible statistical or semi-mechanistic regression (GAMs, BART, PSMs).",
+        "Imperfect-detection field surveys (occupancy, CMR/SCR, distance sampling, eDNA, IPMs), structured expert judgement (Cooke, IDEA, SHELF), and flexible Bayesian or semi-mechanistic regression (INLA, GAMs, BART, PSMs).",
       seeAlso: ["VitalRateModels.jl", "EcologicalDistributionModels.jl"],
     },
     {
@@ -105,7 +105,7 @@ window.ECORECIPES = {
 
   /* Biological Scale × Management Stage architecture map */
   SCALE_MAP: {
-    caption: "Every biological scale × management stage across the 69-package Julia suite. Click any package to jump to its card.",
+    caption: "Every biological scale × management stage across the 72-package Julia suite. Click any package to jump to its card.",
     stages: [
       "1. Observe & Elicit",
       "2. Estimate & Infer",
@@ -120,7 +120,7 @@ window.ECORECIPES = {
         hint: "Physiology, genetics, disease, habitat",
         cells: [
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl"],
-          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "VitalRateModels.jl", "EffectivePopulationSize.jl"],
+          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "IntegratedNestedLaplaceApproximation.jl", "VitalRateModels.jl", "EffectivePopulationSize.jl"],
           ["WildlifeEpidemiology.jl", "PhysiologicallyBasedDemographicModels.jl", "AssistedAdaptationDesign.jl", "QTLSim.jl", "Chytridiomycosis.jl", "PowderyMildew.jl"],
           ["PopulationViability.jl", "EffectivePopulationSize.jl", "EcologicalSensitivity.jl", "EcosystemEnergetics.jl"],
           ["DecisionAnalysis.jl", "AdaptiveManagement.jl", "AssistedAdaptationDesign.jl"],
@@ -156,7 +156,7 @@ window.ECORECIPES = {
         hint: "Fluxes, landscapes, disturbance, governance",
         cells: [
           ["EcologicalMonitoring.jl", "ExpertElicitation.jl", "ModelProvenance.jl", "EcologicalKnowledgeGraphs.jl"],
-          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "BayesianNetworkLearning.jl", "Datalog.jl"],
+          ["EcologicalDistributionModels.jl", "EcologicalMetaAnalysis.jl", "EcologicalCausalInference.jl", "GAM.jl", "IntegratedNestedLaplaceApproximation.jl", "BayesianNetworkLearning.jl", "Datalog.jl"],
           ["EcosystemEnergetics.jl", "LandscapeConnectivity.jl", "LandscapeDisturbance.jl", "CellularAutomataCore.jl", "EcologicalCellularAutomata.jl", "Aeolis.jl"],
           ["DynamicalResilience.jl", "BiodiversityMetrics.jl", "ResilienceCore.jl", "CausalLoopDiagrams.jl", "LogicalEcologicalNetworks.jl", "ProbLog.jl"],
           ["ConservationPlanning.jl", "AdaptiveManagement.jl", "DecisionAnalysis.jl"],
@@ -462,6 +462,33 @@ window.ECORECIPES = {
       blurb:
         "Fit dynamical ODE/DDE/SDE models in which unknown ecological functional responses are learned from time series using penalized splines, Gaussian processes, or neural networks.",
       tags: "psm ude semiparametric functional response spline neural sciml ode dde sde",
+    },
+    {
+      name: "IntegratedNestedLaplaceApproximation.jl",
+      family: "monitoring",
+      role: "method",
+      docs: true,
+      blurb:
+        "Pure-Julia Bayesian inference for latent Gaussian models by Integrated Nested Laplace Approximation (INLA): porting R-INLA and inlabru (SPDE meshes, spatial/areal BYM2, survival, LGCP, DIC/WAIC/CPO, excursions).",
+      tags: "inla r-inla inlabru spde latent gaussian bayesian spatial bym2 lgcp survival matern",
+    },
+    {
+      name: "INLACompatGPL.jl",
+      family: "monitoring",
+      role: "foundation",
+      docs: false,
+      blurb:
+        "Optional GPL-3.0-or-later companion to IntegratedNestedLaplaceApproximation.jl providing R-INLA 26.11.21 bit-for-bit parity numerics (Rmath, GSL, R FFT, and inlabru ports).",
+      tags: "inla gpl rmath gsl parity numerics companion foundation",
+    },
+    {
+      name: "INLACompatGPL_jll.jl",
+      family: "monitoring",
+      role: "foundation",
+      docs: false,
+      blurb:
+        "Binary JLL wrapper shipping libinlacompatgpl (R 4.5.3 nmath, R FFT, and Arm Optimized Routines) for INLACompatGPL.jl.",
+      tags: "inla jll binary gpl rmath libinlacompatgpl foundation",
     },
 
     /* ---------- 5. Bayesian networks & causal models ---------- */
@@ -865,7 +892,7 @@ window.ECORECIPES = {
     { want: "Estimate occupancy, abundance, survival, or eDNA detection from surveys", use: ["EcologicalMonitoring.jl"] },
     { want: "Elicit expert priors, CPTs, or stakeholder MCDA weights (Cooke, IDEA, SHELF, AHP)", use: ["ExpertElicitation.jl"] },
     { want: "Map species distributions (IPPP/MaxEnt, iSDM, JSDM) and spatial CV", use: ["EcologicalDistributionModels.jl", "GAM.jl"] },
-    { want: "Fit smooth regressions, Bayesian trees, or unknown ODE functional responses", use: ["GAM.jl", "BayesianAdditiveRegressionTrees.jl", "PartiallySpecifiedModels.jl"] },
+    { want: "Fit latent Gaussian / spatial SPDE models (INLA/inlabru), smooth regressions, Bayesian trees, or unknown ODE functional responses", use: ["IntegratedNestedLaplaceApproximation.jl", "GAM.jl", "BayesianAdditiveRegressionTrees.jl", "PartiallySpecifiedModels.jl"] },
     { want: "Project a stage-, age-, or size-structured population (MPM, IPM, PSPM, IBM)", use: ["MatrixProjectionModels.jl", "IntegralProjectionModels.jl", "FiniteStatePopulationDynamics.jl", "IndividualBasedPopulationDynamics.jl"] },
     { want: "Run Population Viability Analysis, IUCN Criterion E, or genetic rescue", use: ["PopulationViability.jl", "QTLSim.jl"] },
     { want: "Model wildlife or plant epidemics (thermal R₀, macroparasites, vectors, prions)", use: ["WildlifeEpidemiology.jl", "Chytridiomycosis.jl"] },
