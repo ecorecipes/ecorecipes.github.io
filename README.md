@@ -8,10 +8,12 @@ It is a static site with no frontend build step. GitHub Pages serves the reposit
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Page structure, Scale × Stage map, Matrix, and `EcorecipesRegistry` install guide |
+| `index.html` | Compact homepage: hero, eight family overview cards, portal links, and `EcorecipesRegistry` install guide |
+| `packages.html` | Dedicated searchable/filterable package catalogue (supports `?family=`, `?role=`, `?q=`) and task guide |
+| `matrix.html` | Dedicated matrices page: Biological Scale × Management Stage map and searchable Compatibility, CI & Weakdep Matrix |
 | `assets/packages.js` | **The catalogue**: families, roles, packages, Scale × Stage map, and task guide |
 | `assets/matrix.js` | Auto-generated metadata (versions, Julia compat, CI workflows, Lean 4 proofs, weakdep extensions) |
-| `assets/app.js` | Rendering, search/filters, Scale × Stage map, compatibility matrix, and hero CA animation |
+| `assets/app.js` | Shared multi-page renderer for `index.html`, `packages.html`, and `matrix.html`, filters, and hero CA animation |
 | `assets/style.css` | Styles, including light and dark themes |
 | `scripts/build_matrix.py` | Regenerates `assets/matrix.js` directly from local `*.jl/Project.toml` checkouts |
 

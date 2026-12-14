@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=2">
 <script>
   // Apply a saved theme before first paint.
   try {
@@ -24,11 +24,11 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#packages">Skip to packages</a>
+<a class="skip" href="#overview">Skip to overview</a>
 
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="ecorecipes home">
+    <a class="brand" href="index.html" aria-label="ecorecipes home">
       <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
         <path d="M6 26C6 13 14 6 27 5c-1 13-8 21-21 21Z" fill="currentColor" opacity=".18"/>
         <path d="M6 26C6 13 14 6 27 5c-1 13-8 21-21 21Zm0 0L19 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -36,10 +36,9 @@
       <span>ecorecipes</span>
     </a>
     <nav aria-label="Sections">
-      <a href="#map">Scale map</a>
-      <a href="#guide">Guide</a>
-      <a href="#packages">Packages</a>
-      <a href="#matrix">Matrix</a>
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="packages.html">Packages</a>
+      <a href="matrix.html">Matrices</a>
       <a href="#install">Install</a>
       <a href="https://github.com/ecorecipes">GitHub</a>
     </nav>
@@ -62,102 +61,56 @@
         conservation planning, adaptive control, and Lean-verified decision analysis.
       </p>
       <div class="hero-actions">
-        <a class="btn primary" href="#map">Explore Scale × Stage map</a>
-        <a class="btn" href="#packages">Browse all <span data-stat="julia"></span> Julia packages</a>
+        <a class="btn primary" href="packages.html">Browse <span data-stat="julia"></span> Julia packages &rarr;</a>
+        <a class="btn" href="matrix.html">Scale &amp; Compatibility matrices</a>
         <a class="btn" href="#install">Install via Registry</a>
       </div>
-      <dl class="stats" id="stats"></dl>
     </div>
     <p class="ca-note wrap">Background: a forest-fire cellular automaton, running live.</p>
   </section>
 
-  <section id="map" class="section">
+  <section id="overview" class="section">
     <div class="wrap">
-      <h2>Biological scale × management stage</h2>
+      <h2>Ecosystem families</h2>
       <p class="section-lede">
-        Every method and application package occupies a clear place in the six-stage adaptive ecological management loop across four biological scales (shared foundations and registries support all cells). Click any package pill to jump straight to its catalogue card.
+        Packages are grouped into eight ecological and decision-science families that compose via
+        zero-overwrite Julia weak-dependency extensions. Select any family to filter the catalogue, or click a package pill to inspect its card.
       </p>
-      <div id="scale-map" class="scale-map-wrap"></div>
-    </div>
-  </section>
-
-  <section id="guide" class="section">
-    <div class="wrap">
-      <h2>What do you want to do?</h2>
-      <p class="section-lede">Start from the scientific or management task. Each answer jumps to the relevant package cards below.</p>
-      <ul class="tasks" id="tasks"></ul>
-    </div>
-  </section>
-
-  <section id="packages" class="section">
-    <div class="wrap">
-      <h2>The packages</h2>
-      <p class="section-lede">
-        Grouped into eight ecological and decision-science families. Within each family,
-        packages are tagged by role, version, CI status, and cross-package weakdep extensions.
-      </p>
-    </div>
-
-    <div class="filters" id="filters">
-      <div class="wrap filters-inner">
-        <label class="search">
-          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <span class="sr-only">Search packages</span>
-          <input id="q" type="search" placeholder="Search packages, methods, keywords…" autocomplete="off" spellcheck="false">
-          <kbd>/</kbd>
-        </label>
-        <div class="chips" id="family-chips" role="group" aria-label="Filter by family"></div>
-        <div class="chips roles" id="role-chips" role="group" aria-label="Filter by role"></div>
-      </div>
-    </div>
-
-    <div class="wrap">
-      <p class="result-count" id="result-count" aria-live="polite"></p>
-      <div id="families"></div>
-      <div class="empty" id="empty" hidden>
-        <p>No packages match. <button type="button" class="link" id="clear-filters">Clear filters</button></p>
-      </div>
-      <section class="family" id="uncatalogued" hidden>
-        <header class="family-head">
-          <h3>New on GitHub</h3>
-          <p>Repositories in the organization that this guide has not catalogued yet.</p>
-        </header>
-        <div class="grid" id="uncatalogued-grid"></div>
-      </section>
+      <div class="pillar-grid" id="family-overview"></div>
       <noscript>
-        <p>This catalogue is rendered with JavaScript. You can also browse every repository at
+        <p>Browse every repository directly at
         <a href="https://github.com/orgs/ecorecipes/repositories">github.com/ecorecipes</a>.</p>
       </noscript>
     </div>
   </section>
 
-  <section id="matrix" class="section">
+  <section class="section">
     <div class="wrap">
-      <h2>Compatibility, CI &amp; weakdep extension matrix</h2>
-      <p class="section-lede">
-        Auto-generated directly from every package's <code>Project.toml</code> and GitHub Actions workflow.
-        All 72 Julia packages target <strong>Julia 1.13</strong>, and most expose zero-overwrite weak-dependency extensions so you only pay for the bridges you load.
-      </p>
-      <div class="matrix-controls">
-        <div class="chips" id="matrix-chips" role="group" aria-label="Filter compatibility matrix"></div>
-        <span class="matrix-count muted" id="matrix-count"></span>
-      </div>
-      <div class="matrix-scroll">
-        <table class="matrix-table" id="matrix-table">
-          <thead>
-            <tr>
-              <th>Package</th>
-              <th>Version</th>
-              <th>Julia</th>
-              <th>Architecture</th>
-              <th>CI</th>
-              <th>Docs</th>
-              <th>ecorecipes weakdep extensions</th>
-              <th>External weakdeps</th>
-            </tr>
-          </thead>
-          <tbody id="matrix-body"></tbody>
-        </table>
+      <div class="portal-links">
+        <article class="portal-card">
+          <p class="eyebrow">Catalogue &amp; Task Guide</p>
+          <h3>Find the right package</h3>
+          <p class="muted">
+            Search across all <span data-stat="julia"></span> Julia packages by method, model, or keyword,
+            filter by family or role, or start from a management task in the task guide.
+          </p>
+          <div class="callout-actions">
+            <a class="btn primary" href="packages.html">Open package catalogue</a>
+            <a class="btn" href="packages.html#guide">Task guide</a>
+          </div>
+        </article>
+        <article class="portal-card">
+          <p class="eyebrow">Architecture &amp; Compatibility</p>
+          <h3>Compare across scales &amp; CI</h3>
+          <p class="muted">
+            Inspect the Biological Scale &times; Management Stage map alongside the auto-generated
+            Julia 1.13 compatibility, Lean 4 proof, Catlab, CI, and weakdep extension matrix.
+          </p>
+          <div class="callout-actions">
+            <a class="btn primary" href="matrix.html#map">Scale &times; Stage map</a>
+            <a class="btn" href="matrix.html#compatibility">Compatibility matrix</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -175,7 +128,7 @@
         </p>
         <p>
           Prefer installing a single package without adding the registry? Every Julia card
-          above has a <em>Copy install</em> button for direct GitHub URL installation.
+          in the <a href="packages.html">package catalogue</a> has a <em>Copy install</em> button for direct GitHub URL installation.
         </p>
       </div>
       <div class="install-stack">
@@ -210,8 +163,8 @@ using LandscapeDisturbance</code></pre>
   </div>
 </footer>
 
-<script src="assets/matrix.js"></script>
-<script src="assets/packages.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/matrix.js?v=2"></script>
+<script src="assets/packages.js?v=2"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>

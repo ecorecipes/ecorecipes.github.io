@@ -126,6 +126,7 @@ code { font-family: var(--mono); font-size: .88em; }
 .site-header nav { margin-left: auto; display: flex; gap: 4px; }
 .site-header nav a { color: var(--muted); text-decoration: none; font-size: .93rem; padding: 6px 10px; border-radius: 6px; }
 .site-header nav a:hover { color: var(--ink); background: var(--surface-2); }
+.site-header nav a[aria-current="page"] { color: var(--ink); font-weight: 600; background: var(--surface-2); }
 .icon-btn { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
 .icon-btn:hover { color: var(--ink); background: var(--surface-2); }
 
@@ -151,11 +152,48 @@ code { font-family: var(--mono); font-size: .88em; }
 .btn:hover { border-color: var(--accent); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.primary:hover { filter: brightness(1.08); }
-.stats { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 40px 0 0; }
-.stats div { display: flex; flex-direction: column-reverse; }
-.stats dt { font-size: .8rem; color: var(--muted); }
-.stats dd { margin: 0; font: 600 2rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
 .ca-note { position: relative; font-size: .72rem; color: var(--muted); text-align: right; margin-bottom: 10px; opacity: .8; }
+
+/* ---------- Subpage header (packages.html, matrix.html) ---------- */
+.page-head { border-bottom: 1px solid var(--line); padding: clamp(32px, 5vw, 56px) 0 clamp(28px, 4.5vw, 44px); }
+.page-head h1 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3.1rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.06; }
+.page-head .lede { margin: 14px 0 22px; max-width: 66ch; }
+.back-link { margin: 0 0 14px; font-size: .88rem; }
+.back-link a { color: var(--muted); text-decoration: none; font-weight: 500; }
+.back-link a:hover { color: var(--accent); text-decoration: underline; }
+
+/* ---------- Landing page: Ecosystem families & portal cards ---------- */
+.pillar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.pillar-card {
+  --c: var(--accent);
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 20px 20px 16px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.pillar-card:hover { border-color: color-mix(in srgb, var(--c) 55%, var(--line)); box-shadow: var(--shadow); transform: translateY(-1px); }
+.pillar-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pillar-swatch { width: 14px; height: 14px; border-radius: 4px; background: var(--c); flex: none; }
+.pillar-card h3 { font-size: 1.2rem; line-height: 1.22; }
+.pillar-card .blurb { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.5; flex: 1; }
+.pillar-pills { margin-top: 2px; }
+.pillar-foot { padding-top: 10px; border-top: 1px solid var(--line); font-size: .86rem; font-weight: 600; }
+.pillar-foot a { color: var(--c); text-decoration: none; }
+.pillar-foot a:hover { text-decoration: underline; }
+
+.portal-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.portal-card {
+  display: flex; flex-direction: column; gap: 8px;
+  padding: clamp(20px, 2.8vw, 28px);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.portal-card .eyebrow { margin-bottom: 2px; }
+.portal-card h3 { font-size: 1.35rem; }
+.portal-card p:last-of-type { margin-bottom: 10px; flex: 1; }
+.callout-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.catalogue-section { padding-top: 0; }
 
 /* ---------- Sections ---------- */
 .section { padding: clamp(44px, 6.5vw, 76px) 0 0; }
@@ -230,7 +268,7 @@ kbd { font: .72rem var(--mono); padding: 1px 6px; border: 1px solid var(--line);
 @media (max-width: 780px) {
   #hero-ca { opacity: .45; }
   .filters { position: static; }
-  .site-header nav a:not(:last-child) { display: none; }
+  .site-header nav a:not([href="packages.html"]):not([href="matrix.html"]):not(:last-child) { display: none; }
 }
 
 .result-count { color: var(--muted); font-size: .88rem; margin: 18px 0 0; min-height: 1.4em; }
@@ -301,8 +339,9 @@ kbd { font: .72rem var(--mono); padding: 1px 6px; border: 1px solid var(--line);
 }
 
 /* ---------- Compatibility & Extension Matrix ---------- */
-.matrix-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-.matrix-count { font-size: .86rem; }
+.matrix-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 14px; }
+.matrix-search { flex: 1 1 240px; max-width: 320px; }
+.matrix-count { font-size: .86rem; margin-left: auto; }
 .matrix-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); max-height: 620px; overflow-y: auto; }
 .matrix-table { width: 100%; min-width: 940px; border-collapse: separate; border-spacing: 0; font-size: .84rem; }
 .matrix-table th, .matrix-table td { padding: 9px 11px; text-align: left; border-top: 1px solid var(--line); vertical-align: middle; }
