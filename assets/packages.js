@@ -755,6 +755,16 @@ window.ECORECIPES = {
         "General-compatible Julia package registry indexing all 72 ecorecipes Julia packages with exact tree hashes, enabling one-command Pkg.add installation across the full suite.",
       tags: "registry pkg install catalog foundation",
     },
+    {
+      name: "EcorecipesWiki",
+      family: "decision",
+      role: "foundation",
+      docs: false,
+      lang: "OKF v0.3",
+      blurb:
+        "Open Knowledge Format (OKF) v0.3 knowledge bundle covering the entire ecorecipes ecosystem, with deterministic validation and compiled llms.txt, llms-full.txt, and chunked RAG search-index.json exports.",
+      tags: "wiki okf knowledge base llms.txt rag ai documentation foundation",
+    },
 
     /* ---------- 7. Agent-based models ---------- */
     {
